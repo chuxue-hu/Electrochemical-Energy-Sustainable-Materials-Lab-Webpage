@@ -21,6 +21,7 @@
         'Research Areas': '研究方向',
         'Research Interest': '研究兴趣',
         'Our Team': '团队成员',
+        'IAPME Profile': '学院主页',
         'Members': '成员',
         'Contact Us': '联系我们',
         'Follow us now!': '关注我们',

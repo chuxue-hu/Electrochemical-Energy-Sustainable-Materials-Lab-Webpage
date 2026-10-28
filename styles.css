@@ -1845,6 +1845,36 @@ h2::before, h2::after {
     gap: 1rem;
 }
 
+.institute-profile-button {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.55rem 1rem;
+    border: 1px solid #d5e4f3;
+    border-radius: 999px;
+    background: #f4f8fc;
+    color: #1769aa;
+    font-size: 0.85rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.institute-profile-button:hover,
+.institute-profile-button:focus-visible {
+    background: #1769aa;
+    color: white;
+}
+
+.institute-profile-button .fa-external-link-alt {
+    font-size: 0.7em;
+}
+
 .pi-profile-links .social-link {
     flex: 0 0 40px;
     height: 40px;
