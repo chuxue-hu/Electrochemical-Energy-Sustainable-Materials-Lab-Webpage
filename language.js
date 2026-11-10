@@ -30,6 +30,8 @@
         'Events': '活动',
         'Photo Gallery': '照片图库',
         'Nov 2026': '2026 年 11 月',
+        'Prof. Yan Huang Visited IAPME': '黄燕教授到访 IAPME',
+        'Prof. Yan Huang from Harbin Institute of Technology, Shenzhen visited IAPME.': '哈尔滨工业大学（深圳）黄燕教授到访澳门大学应用物理及材料工程研究院。',
         'Invited Talk at the 24th National Electrochemical Congress': '第24次全国电化学大会受邀报告',
         'An invited talk at the 24th National Electrochemical Congress.': '在第24次全国电化学大会作受邀报告。',
         'Jul 2025': '2025 年 7 月',
