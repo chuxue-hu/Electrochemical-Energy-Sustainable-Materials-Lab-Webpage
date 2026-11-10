@@ -1,14 +1,14 @@
 {
   "publications": [
     {
-      "id": "2026-09-04-emd-air-stable-prelithiation",
+      "id": "2026-11-09-emd-air-stable-prelithiation",
       "title": "Interfacial engineering enables air-stable Li<sub>5</sub>FeO<sub>4</sub> prelithiation additives for long-Life LiFePO<sub>4</sub>|graphite batteries",
       "authors": "He, R.†; Zhu, B.†; Jiang, Z.*; Ma, M.; Wu, M.; Fu, Q.; Liu, Z.*; <strong>Li, Q.*</strong>",
       "journal": "Energy Materials and Devices 2026, 4 (4), 9370111",
       "year": 2026,
-      "date": "2026-09-04",
+      "date": "2026-11-09",
       "doi": "https://doi.org/10.26599/EMD.2026.9370111",
-      "image": "images/2026-12-1-EMD.png",
+      "image": "images/2026-11-09-EMD.png",
       "abstract": "A nanoscale TiO<sub>2</sub> coating improves the air stability of Li<sub>5</sub>FeO<sub>4</sub> prelithiation additives while preserving lithium release. The coated additive compensates for initial lithium loss, and LiFePO<sub>4</sub>/graphite pouch cells retained 60% of their capacity after 2,000 cycles."
     },
     {
