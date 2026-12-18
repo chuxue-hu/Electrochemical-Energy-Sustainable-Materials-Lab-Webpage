@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "id": "2026-12-13-advs-hydrogel-zn-anodes",
+      "title": "Interfacial Chemical Modulation via Molecular Bridging-Enabled Tough Hydrogel Protective Layer for Stabilizing Zn Anodes",
+      "authors": "Li, Z.; Guo, B.; Xie, W.; Jiang, Z.; Yao, J.; <strong>Li, Q.</strong>; Li, N.; Mo, F.; Li, B.",
+      "journal": "Advanced Science 2026, e79299 (online)",
+      "year": 2026,
+      "date": "2026-12-13",
+      "doi": "https://doi.org/10.1002/advs.79299",
+      "image": "images/2026-12-13-advs-hydrogel-zn-anodes.jpg",
+      "abstract": "Flexible aqueous zinc-ion batteries hold great promise for wearable energy storage systems. However, the development of mechanically resilient zinc anodes remains challenging due to severe interfacial instability under repeated deformation and cycling. Conventional protective layers often suffer from insufficient interfacial adhesion and limited mechanical adaptability, resulting in delamination, heterogeneous Zn deposition, and premature battery failure. Herein, we develop an ultrathin tough hydrogel protective layer (AT-gel@Zn) with enhanced interfacial adhesion through a molecular bridging strategy for stabilizing flexible Zn anodes. By employing a bifunctional coupling agent, the hydrogel network is chemically anchored onto the Zn surface and covalently integrated into the polymer matrix, establishing a robust and adaptive Zn/hydrogel interface. This molecularly engineered interface synergistically regulates Zn<sup>2+</sup> transport, redistributes interfacial electric fields, and buffers mechanical stress, enabling dendrite-free Zn deposition under dynamic deformation. The AT-gel@Zn symmetric cell delivers stable cycling exceeding 600 h. The assembled AT-gel@Zn||CuVO full battery exhibits excellent long-term durability, maintaining 64.2% capacity retention after 6000 cycles at 6.0 A g<sup>−1</sup>, while flexible pouch cells retain reliable operation under repeated bending conditions. This work provides a molecular-level interfacial engineering strategy for constructing mechanically robust and durable Zn anodes toward flexible aqueous energy storage systems."
+    },
+    {
       "id": "2026-11-09-emd-air-stable-prelithiation",
       "title": "Interfacial engineering enables air-stable Li<sub>5</sub>FeO<sub>4</sub> prelithiation additives for long-Life LiFePO<sub>4</sub>|graphite batteries",
       "authors": "He, R.†; Zhu, B.†; Jiang, Z.*; Ma, M.; Wu, M.; Fu, Q.; Liu, Z.*; <strong>Li, Q.*</strong>",
