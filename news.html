@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/thumbs/group_logo.webp" type="image/webp">
+    <meta name="description" content="Read the latest publications, awards and team announcements from the Electrochemical Energy &amp; Sustainable Materials Lab at the University of Macau.">
     <title>News | Electrochemical Energy & Sustainable Materials Lab</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="mobile-styles.css">
+    <link rel="stylesheet" href="list-filters.css">
     <script>
         var _hmt = _hmt || [];
         (function() {
@@ -19,15 +21,14 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header>
         <nav class="navbar">
             <div class="logo">
                 <a href="https://www.um.edu.mo/" aria-label="University of Macau Link">
-                    <img src="logo/UM_logo_transparent.png" alt="University of Macau">
+                    <img width="240" height="200" src="logo/UM_logo_transparent.webp" alt="University of Macau">
                 </a>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <i class="fas fa-bars"></i>
-                </button>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
             </div>
             <ul class="nav-links">
                 <li><a href="home.html">Home</a></li>
@@ -40,19 +41,29 @@
         </nav>
     </header>
 
-    <main class="news-page">
+    <main id="main" tabindex="-1" class="news-page">
         <h1>News</h1>
-        
-        <div class="news-filters">
-            <button class="filter-btn active" data-year="all">All</button>
-            <button class="filter-btn" data-year="2026">2026</button>              
-            <button class="filter-btn" data-year="2025">2025</button>            
-            <button class="filter-btn" data-year="2024">2024</button>
-            <button class="filter-btn" data-year="2023">2023</button>
-            <button class="filter-btn" data-year="2022">2022</button>
-            <button class="filter-btn" data-year="2021">2021</button>
-            <button class="filter-btn" data-year="2020">2020</button>
-            <button class="filter-btn" data-year="2016">2016</button>
+
+        <div class="list-tools" role="search">
+            <div class="news-filters" role="group" aria-label="Filter by year">
+                <button class="filter-btn active" data-year="all">All</button>
+                <button class="filter-btn" data-year="2026">2026</button>
+                <button class="filter-btn" data-year="2025">2025</button>
+                <button class="filter-btn" data-year="2024">2024</button>
+                <button class="filter-btn" data-year="2023">2023</button>
+                <button class="filter-btn" data-year="2022">2022</button>
+                <button class="filter-btn" data-year="2021">2021</button>
+                <button class="filter-btn" data-year="2020">2020</button>
+                <button class="filter-btn" data-year="2016">2016</button>
+            </div>
+            <label class="list-search">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <input type="search" aria-controls="news-list" placeholder="Search news" data-zh="搜索新闻">
+            </label>
+        </div>
+        <div class="list-feedback">
+            <span role="status">Loading…</span>
+            <button type="button" hidden></button>
         </div>
 
         <div class="news-list" id="news-list">
@@ -61,16 +72,16 @@
     </main>
 
     <footer>
-        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img src="logo/UM_logo.png" alt="University of Macau" loading="lazy" decoding="async"></a></div>
+        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img width="380" height="327" src="logo/UM_logo.webp" alt="University of Macau" loading="lazy" decoding="async"></a></div>
         <div class="contact-info">
             <div class="contact-copy">
                 <h3>Contact Us</h3>
                 <p>Address: University Avenue, Taipa, Macau, China</p>
                 <p>University of Macau Research Building (N23)</p>
-                <p>Tel: +853 8822 4142</p>
+                <p>Tel: <a href="tel:+85388224142">+853 8822 4142</a></p>
                 <p>Fax: +853 8822 2454</p>
-                <p>Email: liqing@um.edu.mo</p>
-                <p>General enquiries: iapme.enquiry@um.edu.mo</p>
+                <p>Email: <a href="mailto:liqing@um.edu.mo">liqing@um.edu.mo</a></p>
+                <p>General enquiries: <a href="mailto:iapme.enquiry@um.edu.mo">iapme.enquiry@um.edu.mo</a></p>
             </div>
             <div class="wechat-card">
                 <img src="images/liqing_research.png" alt="Scan to follow the Electrochemical Energy & Sustainable Materials Lab WeChat account" loading="lazy" decoding="async">
@@ -80,6 +91,7 @@
     </footer>
 
     <script src="nav.js"></script>
+    <script src="list-filters.js"></script>
     <script src="news.js"></script>
     <script src="language.js"></script>
 </body>

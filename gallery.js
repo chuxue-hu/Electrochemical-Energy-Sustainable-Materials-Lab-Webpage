@@ -1,141 +1,107 @@
-document.addEventListener('DOMContentLoaded', function() {
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const timelineItems = document.querySelectorAll('.timeline-item');
+document.addEventListener('DOMContentLoaded', () => {
+    const filters = document.querySelectorAll('.gallery-filters .filter-btn');
     const timeline = document.querySelector('.timeline');
+    const items = Array.from(timeline.querySelectorAll('.timeline-item'));
 
-    // 排序函数
-    function sortByDate() {
-        const items = Array.from(timelineItems);
-        items.sort((a, b) => {
-            // Undated photos follow the dated entries; month-only dates use
-            // the first day solely as a sorting key, not as a displayed date.
-            const dateA = a.dataset.date ? new Date(a.dataset.date).getTime() : 0;
-            const dateB = b.dataset.date ? new Date(b.dataset.date).getTime() : 0;
-            return dateB - dateA; // 降序排列，最新的在前
+    // ISO dates sort chronologically. Keep undated group photos at the end.
+    items.sort((a, b) => (b.dataset.date || '').localeCompare(a.dataset.date || ''));
+    timeline.append(...items);
+
+    filters.forEach(button => {
+        button.addEventListener('click', () => {
+            filters.forEach(filter => {
+                filter.classList.toggle('active', filter === button);
+                filter.setAttribute('aria-pressed', String(filter === button));
+            });
+            const category = button.dataset.filter;
+            items.forEach(item => {
+                item.hidden = category !== 'all' && item.dataset.category !== category;
+            });
         });
+    });
 
-        // 重新添加排序后的元素
-        items.forEach(item => timeline.appendChild(item));
+    const dialog = document.querySelector('.gallery-lightbox');
+    const photo = dialog.querySelector('.lightbox-photo');
+    const caption = dialog.querySelector('.lightbox-caption');
+    const title = dialog.querySelector('#photo-title');
+    const description = dialog.querySelector('#photo-description');
+    const counter = dialog.querySelector('.lightbox-counter');
+    const close = dialog.querySelector('.lightbox-close');
+    const prev = dialog.querySelector('.lightbox-prev');
+    const next = dialog.querySelector('.lightbox-next');
+    let photos = [];
+    let current = 0;
+
+    function showPhoto(index) {
+        current = (index + photos.length) % photos.length;
+        const image = photos[current];
+        const item = image.closest('.timeline-item');
+        const heading = item.querySelector('.image-overlay h3')?.textContent || image.alt;
+        const date = item.querySelector('.date-tag')?.textContent;
+        title.textContent = date ? `${date} · ${heading}` : heading;
+        description.textContent = item.querySelector('.image-overlay p')?.textContent || '';
+        caption.scrollTop = 0;
+        photo.alt = image.alt;
+        photo.src = image.dataset.full || image.src;
+        counter.textContent = `${current + 1} / ${photos.length}`;
     }
 
-    // 初始排序
-    sortByDate();
+    items.forEach((item, index) => {
+        const card = item.querySelector('.gallery-card, .gallery-image-stack');
+        const image = card?.querySelector('img');
+        if (!image) return;
 
-    // 筛选功能
-    filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            filterBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            
-            const filter = btn.dataset.filter;
-            
-            timelineItems.forEach(item => {
-                if (filter === 'all' || item.dataset.category === filter) {
-                    item.style.display = 'block';
-                    // 重新触发动画
-                    item.style.animation = 'none';
-                    item.offsetHeight;
-                    item.style.animation = 'fadeInUp 0.5s ease forwards';
-                } else {
-                    item.style.display = 'none';
-                }
-            });
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'gallery-open';
+        button.setAttribute('aria-haspopup', 'dialog');
+        const label = item.querySelector('.image-overlay h3') || image;
+        if (!label.id) label.id = `gallery-label-${index}`;
+        button.setAttribute('aria-labelledby', label.id);
+        card.appendChild(button);
+
+        button.addEventListener('click', () => {
+            if (!dialog.showModal) {
+                window.location.href = image.dataset.full || image.src;
+                return;
+            }
+
+            // Include stacked photos, but only within the current category.
+            photos = Array.from(timeline.querySelectorAll('.timeline-item:not([hidden]) img'));
+            prev.hidden = next.hidden = photos.length < 2;
+            const chinese = document.documentElement.lang.startsWith('zh');
+            close.setAttribute('aria-label', chinese ? '关闭' : 'Close');
+            prev.setAttribute('aria-label', chinese ? '上一张照片' : 'Previous photo');
+            next.setAttribute('aria-label', chinese ? '下一张照片' : 'Next photo');
+            showPhoto(photos.indexOf(image));
+            dialog.showModal();
         });
     });
 
-    // 图片加载动画
-    const images = document.querySelectorAll('.gallery-image img');
-    images.forEach(img => {
-        if (img.complete) {
-            img.parentElement.classList.add('loaded');
-        } else {
-            img.addEventListener('load', () => {
-                img.parentElement.classList.add('loaded');
-            });
-        }
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+        if (event.target === dialog) dialog.close();
+    });
+    prev.addEventListener('click', () => showPhoto(current - 1));
+    next.addEventListener('click', () => showPhoto(current + 1));
+    dialog.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') showPhoto(current - 1);
+        if (event.key === 'ArrowRight') showPhoto(current + 1);
     });
 
-    // 添加多图片展示功能
-    const imageStacks = document.querySelectorAll('.gallery-image-stack');
-    
-    // 创建展开视图容器
-    const expandedView = document.createElement('div');
-    expandedView.className = 'gallery-images-expanded';
-    expandedView.setAttribute('role', 'dialog');
-    expandedView.setAttribute('aria-modal', 'true');
-    document.body.appendChild(expandedView);
-
-    expandedView.addEventListener('click', (e) => {
-        if (e.target === expandedView) {
-            expandedView.style.display = 'none';
+    // Ignore vertical scrolling and multi-touch zoom.
+    let start;
+    photo.addEventListener('touchstart', event => {
+        start = event.touches.length === 1 ? event.touches[0] : null;
+    }, { passive: true });
+    photo.addEventListener('touchend', event => {
+        if (!start) return;
+        const end = event.changedTouches[0];
+        const dx = end.clientX - start.clientX;
+        const dy = end.clientY - start.clientY;
+        start = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+            showPhoto(current + (dx < 0 ? 1 : -1));
         }
     });
-
-    document.addEventListener('keydown', (e) => {
-        if (expandedView.style.display !== 'flex') return;
-
-        if (e.key === 'Escape') {
-            expandedView.style.display = 'none';
-        } else if (e.key === 'ArrowLeft') {
-            expandedView.querySelector('.prev')?.click();
-        } else if (e.key === 'ArrowRight') {
-            expandedView.querySelector('.next')?.click();
-        }
-    });
-
-    imageStacks.forEach(stack => {
-        const images = stack.querySelectorAll('img');
-        if (images.length > 1) {
-            // 为多图片添加点击事件
-            stack.addEventListener('click', () => {
-                showExpandedView(images);
-            });
-        }
-    });
-
-    function showExpandedView(images) {
-        let currentIndex = 0;
-        
-        // 创建展开视图的HTML
-        expandedView.innerHTML = `
-            <div class="expanded-images-container">
-                ${Array.from(images).map((img, i) => `
-                    <div class="expanded-image ${i === 0 ? 'active' : ''}">
-                        <img src="${img.src}" alt="${img.alt}">
-                    </div>
-                `).join('')}
-                <button class="image-nav-btn prev" aria-label="Previous image">←</button>
-                <button class="image-nav-btn next" aria-label="Next image">→</button>
-                <div class="image-counter">1/${images.length}</div>
-            </div>
-        `;
-
-        // 显示展开视图
-        expandedView.style.display = 'flex';
-
-        // 添加导航功能
-        const prevBtn = expandedView.querySelector('.prev');
-        const nextBtn = expandedView.querySelector('.next');
-        const counter = expandedView.querySelector('.image-counter');
-        const expandedImages = expandedView.querySelectorAll('.expanded-image');
-
-        function showImage(index) {
-            expandedImages.forEach(img => img.classList.remove('active'));
-            expandedImages[index].classList.add('active');
-            counter.textContent = `${index + 1}/${images.length}`;
-        }
-
-        prevBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            currentIndex = (currentIndex - 1 + images.length) % images.length;
-            showImage(currentIndex);
-        });
-
-        nextBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            currentIndex = (currentIndex + 1) % images.length;
-            showImage(currentIndex);
-        });
-
-    }
 });

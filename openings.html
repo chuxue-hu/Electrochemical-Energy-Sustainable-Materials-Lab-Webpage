@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/thumbs/group_logo.webp" type="image/webp">
+    <meta name="description" content="Find research opportunities for PhD students, postdoctoral researchers and research assistants in Prof. Qing Li’s group at the University of Macau.">
     <title>Openings | Electrochemical Energy & Sustainable Materials Lab</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="mobile-styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <script>
         var _hmt = _hmt || [];
         (function() {
@@ -19,13 +20,14 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header>
         <nav class="navbar">
             <div class="logo">
                 <a href="https://www.um.edu.mo/" aria-label="University of Macau Link">
-                    <img src="logo/UM_logo_transparent.png" alt="University of Macau">
+                    <img width="240" height="200" src="logo/UM_logo_transparent.webp" alt="University of Macau">
                 </a>
-                <button class="mobile-menu-btn" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
             </div>
             <ul class="nav-links">
                 <li><a href="home.html">Home</a></li>
@@ -38,7 +40,7 @@
         </nav>
     </header>
 
-    <main class="openings-page">
+    <main id="main" tabindex="-1" class="openings-page">
         <section class="openings-intro">
             <p class="openings-eyebrow">Join Our Lab</p>
             <h1>Openings</h1>
@@ -48,7 +50,7 @@
 
         <section class="openings-details" aria-label="Available positions">
             <article class="opening-card opening-card-wide">
-                <div class="opening-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="opening-icon"><svg class="icon" aria-hidden="true"><use href="logo/icons.svg#degree"></use></svg></div>
                 <h2>Ph.D. Students</h2>
                 <p>We welcome highly motivated students interested in pursuing a PhD at the University of Macau.</p>
                 <ul>
@@ -63,7 +65,7 @@
             </article>
 
             <article class="opening-card opening-card-wide">
-                <div class="opening-icon"><i class="fas fa-flask"></i></div>
+                <div class="opening-icon"><svg class="icon" aria-hidden="true"><use href="logo/icons.svg#flask"></use></svg></div>
                 <h2>Postdoctoral Researchers</h2>
                 <p>We welcome applications from highly motivated researchers interested in developing independent and collaborative research in electrochemical energy storage and related fields.</p>
                 <ul>
@@ -76,14 +78,14 @@
             </article>
 
             <article class="opening-card opening-card-wide">
-                <div class="opening-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="opening-icon"><svg class="icon" aria-hidden="true"><use href="logo/icons.svg#location"></use></svg></div>
                 <h2>Postdoctoral Opportunities in Hengqin</h2>
                 <p>Additional postdoctoral opportunities may be available through the Zhuhai UM Science &amp; Technology Research Institute (ZUMRI) in Hengqin.</p>
                 <p>These positions offer competitive remuneration, and eligible candidates may also benefit from additional postdoctoral support and talent programmes available in Hengqin, subject to the applicable policies.</p>
             </article>
 
             <article class="opening-card opening-card-wide">
-                <div class="opening-icon"><i class="fas fa-user-graduate"></i></div>
+                <div class="opening-icon"><svg class="icon" aria-hidden="true"><use href="logo/icons.svg#researcher"></use></svg></div>
                 <h2>Research Assistants</h2>
                 <p>Research Assistant positions are available for candidates with backgrounds in chemistry, materials science, electrochemistry, physics, chemical engineering, or related disciplines.</p>
                 <p>Research topics and appointment arrangements can be discussed on a case-by-case basis. Candidates who are interested in gaining research experience before applying for a PhD are particularly encouraged to apply, and priority may be given to candidates with plans to pursue doctoral study in the group.</p>
@@ -98,16 +100,16 @@
     </main>
 
     <footer>
-        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img src="logo/UM_logo.png" alt="University of Macau" loading="lazy" decoding="async"></a></div>
+        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img width="380" height="327" src="logo/UM_logo.webp" alt="University of Macau" loading="lazy" decoding="async"></a></div>
         <div class="contact-info">
             <div class="contact-copy">
                 <h3>Contact Us</h3>
                 <p>Address: University Avenue, Taipa, Macau, China</p>
                 <p>University of Macau Research Building (N23)</p>
-                <p>Tel: +853 8822 4142</p>
+                <p>Tel: <a href="tel:+85388224142">+853 8822 4142</a></p>
                 <p>Fax: +853 8822 2454</p>
-                <p>Email: liqing@um.edu.mo</p>
-                <p>General enquiries: iapme.enquiry@um.edu.mo</p>
+                <p>Email: <a href="mailto:liqing@um.edu.mo">liqing@um.edu.mo</a></p>
+                <p>General enquiries: <a href="mailto:iapme.enquiry@um.edu.mo">iapme.enquiry@um.edu.mo</a></p>
             </div>
             <div class="wechat-card">
                 <img src="images/liqing_research.png" alt="Follow the lab" loading="lazy" decoding="async">

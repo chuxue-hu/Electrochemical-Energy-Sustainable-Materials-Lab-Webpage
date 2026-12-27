@@ -7,6 +7,8 @@ description: Add or update news, publications, team members, or gallery items on
 
 The lab site has no build step or templating. Each content type follows a different update pattern, and most changes touch multiple files. This skill documents the exact steps and conventions so edits are consistent and nothing links to a 404.
 
+For bilingual text, add exact English-to-Chinese mappings for new headings, captions and descriptions to `language.js`. Keep titles of papers and author names in English. The gallery and publication previews are optional static assets. No build command is required.
+
 ## News — JSON + per-item HTML, both required
 
 A news entry is two files: an object in `news.json` and a matching `news/<id>.html`.
@@ -48,7 +50,8 @@ A publication is a single object in `publications.json`. There is no per-paper H
    - `date`: `YYYY-MM-DD` — drives sort order.
    - `doi`: full URL (`https://doi.org/10....`).
    - `image`: path to the TOC figure, `images/<filename>`. The path must match exactly.
-   - `abstract`: 1–4 sentences. Keep it concise — the card layout clips long text, and a separate full-length abstract lives on the news detail page if one exists. HTML allowed.
+   - `thumbnail` (optional): a smaller preview in `images/thumbs/`. Omit it to use the full `image` for both the preview and the full-size link.
+   - `abstract`: 1–4 sentences. Keep it concise. Long abstracts can be expanded on the publications page. HTML allowed.
 2. **Add the TOC figure to `images/`** with naming `<YYYY-MM-DD>-<tag>.png` (or `.jpg`/`.jpeg`). The filename must match the `image` field. If the user supplies a filename with a malformed date (e.g. `2026-0715-JMCA.png`), rename it to the canonical `2026-07-15-JMCA.png` and use that in the JSON.
 3. **If a new year appears**, add `<button class="filter-btn" data-year="YYYY">YYYY</button>` to the filter row in `publications.html` (hardcoded, like news). Skip if the button already exists.
 4. `home.html` and `publications.html` both render dynamically from `publications.json`, so they pick up the new entry automatically.
@@ -79,7 +82,7 @@ Member data is hardcoded in `<div class="member-card">` blocks in both `team.htm
 ### Adding a new member
 1. Add the photo to `images/`.
 2. Add a `<div class="member-card">` block to `team.html` in the right section. Copy an existing card as a template; the structure is `<div class="member-photo"><img></div>` + `<div class="member-info">` with `<h3>`, `<p class="period">`, `<p class="education">` / `<p class="current">`, and `member-social` links.
-3. Add a corresponding `<div class="member-card">` to the `home.html` member slider (inside `<div class="member-slider">`). The home card is a simplified version: `<p class="period">Ph.D. Student</p>` instead of the period range, and usually one `<p class="current">` or `<p class="education">` line. Include `loading="lazy"` on the `<img>` (home uses it; team.html doesn't).
+3. Add a corresponding `<div class="member-card">` to the `home.html` member slider (inside `<div class="member-slider">`). The home card is a simplified version: `<p class="period">Ph.D. Student</p>` instead of the period range, and usually one `<p class="current">` or `<p class="education">` line. Use the same image path on both pages and include `loading="lazy"` and `decoding="async"`. If a smaller portrait is available in `images/thumbs/`, use it for both cards.
 4. If a richer bio is needed in the future, first introduce and wire up an explicit data-rendering path; the current pages have no people data JS source.
 
 ### Member leaving / graduating (move to Alumni)
@@ -105,6 +108,7 @@ Gallery items are hardcoded `<div class="timeline-item" data-date="YYYY-MM-DD" d
 2. Add a `<div class="timeline-item">` block to `gallery.html`. Copy an existing one as a template. Set:
    - `data-date="YYYY-MM-DD"` — sort key (newest first).
    - `data-category="group" | "events" | "research"` — must match one of the filter button values.
+   - Place the preview image in `gallery/thumbs/` and set the image’s `data-full` to the original in `gallery/`. If there is only one file, use the original as `src` and omit `data-full`.
 3. No filter buttons to update — categories are fixed (`group`, `events`, `research`).
 4. For multi-photo items, use a `<div class="gallery-image-stack">` with multiple `<img>` tags; `gallery.js` wires up the expanded lightbox view automatically.
 

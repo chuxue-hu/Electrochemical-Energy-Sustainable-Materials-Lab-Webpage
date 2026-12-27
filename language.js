@@ -7,10 +7,35 @@
     // The interface and explanatory copy below are translated locally so the
     // switch works on GitHub Pages without a translation service.
     const rawTranslations = {
+        'Explore Research': '了解研究方向',
+        'Skip to content': '跳至正文',
+        'Views': '浏览量',
+        'Visitors': '访客数',
+        'Toggle menu': '切换导航菜单',
+        'Previous members': '上一组成员',
+        'Next members': '下一组成员',
+        'Email Prof. Qing Li': '给李清教授发送邮件',
+        'IAPME homepage': '应用物理及材料工程研究院主页',
+        'University of Macau Link': '澳门大学主页',
+        'University of Macau homepage': '澳门大学主页',
+        'Available positions': '招聘岗位',
+        'Loading…': '正在加载…',
+        'Unable to load items.': '加载失败。',
+        'Try again': '重试',
+        'Title:': '题目：',
+        'Journal:': '期刊：',
+        'Authors:': '作者：',
+        'Status:': '状态：',
+        'New Publication in Journal of Materials Chemistry A': 'Journal of Materials Chemistry A 发表新论文',
+        'Solvation regulation, coordination chemistry, redox speciation, and application-driven electrolyte design.': '溶剂化调控、配位化学、氧化还原物种与面向应用的电解液设计。',
+        'Materials design, prelithiation chemistry, diagnostic strategies, degradation, and failure analysis.': '材料设计、预锂化化学、诊断策略、性能衰减与失效分析。',
+        'Atmospheric water harvesting, waste upcycling, and AI-guided materials discovery and electrochemical research.': '大气集水、废弃物高值化利用以及人工智能辅助的材料发现与电化学研究。',
+        'Academic profiles': '学术主页',
+        'Research profile highlights': '科研成果概览',
         'Home': '首页',
         'Publication': '论文发表',
         'Publications': '论文发表',
-        'Publications(selected)': '论文发表（精选）',
+        'Selected Publications': '精选论文',
         'For full publication list, please refer to Google Scholar.': '完整论文列表请参阅 Google Scholar。',
         'Team': '团队',
         'News': '新闻',
@@ -29,6 +54,13 @@
         'Group Photos': '课题组照片',
         'Events': '活动',
         'Photo Gallery': '照片图库',
+        'Dec 2026': '2026 年 12 月',
+        'Prof. Feiyu Kang Visited UM': '康飞宇教授到访澳门大学',
+        'Prof. Feiyu Kang from Tsinghua University visited the University of Macau.': '清华大学康飞宇教授到访澳门大学。',
+        'Prof. Guohua Chen Visited IAPME': '陈国华教授到访 IAPME',
+        "Prof. Guohua Chen from HKUST, Prof. Qing Li's MPhil supervisor, visited IAPME.": '李清教授的硕士生导师、香港科技大学陈国华教授到访澳门大学应用物理及材料工程研究院。',
+        'Invited Talk at SICC-13 in Singapore': '受邀在新加坡 SICC-13 会议上作报告',
+        'Prof. Li gave an invited talk at the 13th Singapore International Chemistry Conference (SICC-13) in Singapore.': '李清教授在第十三届新加坡国际化学大会（SICC-13）上作邀请报告。',
         'Nov 2026': '2026 年 11 月',
         'Prof. Yan Huang Visited IAPME': '黄燕教授到访 IAPME',
         'Prof. Yan Huang from Harbin Institute of Technology, Shenzhen visited IAPME.': '哈尔滨工业大学（深圳）黄燕教授到访澳门大学应用物理及材料工程研究院。',
@@ -66,9 +98,7 @@
         'Jul 2026': '2026 年 7 月',
         'Jun 2026': '2026 年 6 月',
         'Join Our Lab': '加入我们',
-        'Openings': '招生/招聘',
-        'Ph.D. Students': '博士生',
-        'Postdoctoral Researchers': '博士后',
+        'Openings': '招生招聘',
         'Postdoctoral Opportunities in Hengqin': '横琴博士后机会',
         'Research Assistants': '科研助理',
         'How to Apply': '申请方式',
@@ -104,7 +134,7 @@
         'Application-Oriented Lithium-Ion Battery Materials': '面向应用的锂离子电池材料',
         'Sustainability-Driven Interdisciplinary Research': '可持续发展驱动的交叉研究',
         'Electrochemical Energy & Sustainable Materials Lab @ University of Macau': '澳门大学电化学能源与可持续材料课题组',
-        'Electrochemical Energy & Sustainable Materials Lab @ UM': 'Electrochemical Energy & Sustainable Materials Lab @ UM',
+        'Electrochemical Energy & Sustainable Materials Lab @ UM': '澳门大学电化学能源与可持续材料课题组',
         'Multiscale Approaches to Sustainable Energy‑Material Development': '可持续能源材料发展的多尺度研究',
         'Multiscale Approaches to Sustainable Energy鈥慚aterial Development': '可持续能源材料发展的多尺度研究',
         'Our group develops advanced materials, interfaces, and electrolyte chemistries for sustainable energy storage and beyond. We combine electrochemistry, materials science, and multiscale characterization to understand ion transport, interfacial reactions, and degradation mechanisms, then translate these insights into practical battery systems. Our research spans aqueous zinc batteries, redox flow batteries, lithium-ion battery materials and prelithiation, operando and in situ diagnostics, and sustainability-driven directions including biomass upcycling, atmospheric water harvesting, and AI-guided materials discovery. By connecting molecular-scale chemistry with cell-level engineering, we aim to create safer, longer-lasting, higher-energy, and more sustainable energy technologies.': '本课题组面向可持续能源存储及相关领域，开展先进材料、界面与电解液化学研究。我们结合电化学、材料科学与多尺度表征，解析离子传输、界面反应和衰减机制，并将基础认识转化为实用电池体系。研究方向涵盖水系锌电池、液流电池、锂离子电池材料与补锂化学、operando/in situ 表征，以及生物质高值化利用、大气集水和人工智能辅助材料发现等可持续发展方向。通过连接分子尺度化学与电芯工程，我们致力于构建更安全、更耐久、更高能量密度的可持续能源技术。',
@@ -143,6 +173,40 @@
         'Research topics and appointment arrangements can be discussed on a case-by-case basis. Candidates who are interested in gaining research experience before applying for a PhD are particularly encouraged to apply, and priority may be given to candidates with plans to pursue doctoral study in the group.': '研究主题和聘用安排可根据具体情况协商。我们特别鼓励希望在申请博士前积累科研经验的候选人申请；计划在本课题组攻读博士学位的候选人可能优先考虑。',
         'Interested candidates are encouraged to send a Curriculum Vitae (CV) and a brief description of their research interests.': '有意向的候选人请发送个人简历（CV）和简短的研究兴趣介绍。',
         'Please send your application to': '请将申请材料发送至',
+        // News summaries and article introductions
+        "We are excited to share a new publication in Advanced Science: Fixed-Linkage Enabled Ultra-Stable Ion Transport Channels in Membranes for Long-Life Alkaline Flow Batteries. The work shows how carefully engineered membrane channels can support more durable alkaline flow batteries.": "课题组在 <strong><em>Advanced Science</em></strong> 发表论文《<strong>Fixed-Linkage Enabled Ultra-Stable Ion Transport Channels in Membranes for Long-Life Alkaline Flow Batteries</strong>》。研究表明，精心设计膜内离子传输通道有助于延长碱性液流电池的使用寿命。",
+        "We are pleased to announce our publication on fixed-linkage membranes for ultra-stable ion transport in long-life alkaline flow batteries. The work connects membrane architecture with durable transport and cycling behavior.": "课题组发表了关于固定连接结构膜的研究，探讨如何在长寿命碱性液流电池中实现超稳定的离子传输。研究揭示了膜结构与长期离子传输性能及循环稳定性之间的联系。",
+        "Our latest work in Advanced Energy Materials, Engineering Trace-Amount Electrolyte Additives for Aqueous Zinc Batteries, explores how tiny amounts of electrolyte additives can make a meaningful difference to zinc-battery performance.": "课题组在 <strong><em>Advanced Energy Materials</em></strong> 发表的最新研究《<strong>Engineering Trace-Amount Electrolyte Additives for Aqueous Zinc Batteries</strong>》探讨了微量电解液添加剂如何显著改善锌电池性能。",
+        "We are pleased to announce our publication on engineering trace-amount electrolyte additives for aqueous zinc batteries. The study links precise electrolyte chemistry with improved zinc-battery operation.": "课题组发表了关于水系锌电池微量电解液添加剂设计的研究，探讨精细调控电解液化学如何改善锌电池的运行性能。",
+        "We are pleased to announce our new perspective, Electrolyte Design for Aqueous Batteries, published in Science Advances. The article connects electrolyte chemistry, interfacial regulation, and practical aqueous-battery design.": "课题组在 <strong><em>Science Advances</em></strong> 发表观点文章《<strong>Electrolyte Design for Aqueous Batteries</strong>》，从电解液化学和界面调控的角度探讨实用水系电池的设计。",
+        "We are pleased to announce our publication on electrolyte design for aqueous batteries. The work develops chemistry principles that connect electrolyte structure and regulation with electrochemical performance.": "课题组发表了关于水系电池电解液设计的研究，提出了将电解液结构及其调控与电化学性能联系起来的化学原理。",
+        "Welcome Bowen Liang, who has joined our group as a Master's student! We are delighted to have him on board and look forward to his contributions to our research community.": "欢迎 <strong>Bowen Liang</strong> 加入课题组攻读硕士学位！很高兴迎来新成员，期待他为团队的科研工作作出贡献。",
+        "A warm welcome to Zhaoyang Zhang, who has joined our group as a PhD student! We look forward to supporting his work on sustainable materials and water-related technologies.": "热烈欢迎 <strong>Zhaoyang Zhang</strong> 加入课题组攻读博士学位！我们期待支持他开展可持续材料与水相关技术的研究。",
+        "Congratulations! Our paper titled Solvation Reconfiguration Enables Two-Electron Iodine Chemistry Through Chloride Activation for High-Energy Zn-Iodine Flow Batteries has been accepted for publication in Angewandte Chemie International Edition.": "祝贺课题组论文《<strong>Solvation Reconfiguration Enables Two-Electron Iodine Chemistry Through Chloride Activation for High-Energy Zn-Iodine Flow Batteries</strong>》获 <strong><em>Angewandte Chemie International Edition</em></strong> 接收！",
+        "We are excited to see The Transformative Potential of Cellulose in Energy Storage Systems published in Energy Materials and Devices. This work highlights cellulose as a versatile and sustainable platform for future energy technologies.": "课题组论文《<strong>The Transformative Potential of Cellulose in Energy Storage Systems</strong>》已在 <strong><em>Energy Materials and Devices</em></strong> 发表。文章介绍了纤维素的多种用途及其作为可持续材料在未来能源技术中的应用潜力。",
+        "We are pleased to announce our publication examining the transformative potential of cellulose in energy-storage systems. The work highlights cellulose-based materials as a sustainable platform for energy technologies.": "课题组发表了关于纤维素在储能系统中变革潜力的研究，重点介绍了纤维素基材料如何为能源技术提供可持续的材料平台。",
+        "Our study Zinc Powder Anodes for Rechargeable Aqueous Zinc-Based Batteries is now published in Nano Letters, offering a fresh look at zinc-powder architectures for rechargeable aqueous batteries.": "课题组论文《<strong>Zinc Powder Anodes for Rechargeable Aqueous Zinc-Based Batteries</strong>》已在 <strong><em>Nano Letters</em></strong> 发表，为可充电水系电池中锌粉负极的结构设计提供了新视角。",
+        "We are pleased to announce our publication on zinc powder anodes for rechargeable aqueous zinc-based batteries. The work evaluates zinc powder as a practical architecture for rechargeable aqueous storage.": "课题组发表了关于可充电水系锌基电池锌粉负极的研究，评估了采用锌粉构建负极在可充电水系储能体系中的实用性。",
+        "Now published in ACS Nano, Crystal Orientation Engineering of Perfectly Matched Heterogeneous Textured ZnSe for an Enhanced Interfacial Kinetic Zn Anode demonstrates how texture can unlock faster zinc-anode interfacial kinetics.": "课题组在 <strong><em>ACS Nano</em></strong> 发表论文《<strong>Crystal Orientation Engineering of Perfectly Matched Heterogeneous Textured ZnSe for an Enhanced Interfacial Kinetic Zn Anode</strong>》，揭示了织构如何加快锌负极界面的反应动力学过程。",
+        "We are pleased to announce our publication on crystal-orientation engineering of textured ZnSe for enhanced interfacial kinetics at zinc anodes. The study connects heterogeneous texture design with improved zinc-anode behavior.": "课题组发表了关于织构化 ZnSe 晶体取向调控的研究，探讨异质织构设计如何改善锌负极的界面反应动力学及电极性能。",
+        "Our work in Science Bulletin, Distinct Chemistry between Zn and Li at Varied Temperature, reveals how temperature reshapes the chemistry of zinc and lithium systems.": "课题组在 <strong><em>Science Bulletin</em></strong> 发表论文《<strong>Distinct Chemistry between Zn and Li at Varied Temperature</strong>》，揭示了温度如何改变锌体系和锂体系的化学行为。",
+        "We are pleased to announce our publication comparing the distinct chemistry of zinc and lithium at varied temperatures. The study clarifies temperature-dependent interfacial and reaction behavior.": "课题组发表的研究比较了锌和锂在不同温度下的化学行为差异，阐明了界面行为与反应过程随温度变化的规律。",
+        "A new article in Small, Mechanistic Study of Interfacial Modification for Stable Zn Anode Based on a Thin Separator, shows how separator design can guide interfacial evolution and stabilize zinc cycling.": "课题组在 <strong><em>Small</em></strong> 发表论文《<strong>Mechanistic Study of Interfacial Modification for Stable Zn Anode Based on a Thin Separator</strong>》，揭示了隔膜设计如何调控界面演化、提高锌负极的循环稳定性。",
+        "We are pleased to announce our publication on interfacial modification for a stable zinc anode using a thin separator. The work clarifies how separator-mediated interface regulation improves zinc-anode cycling.": "课题组发表了利用薄隔膜进行界面改性以稳定锌负极的研究，阐明了隔膜介导的界面调控如何改善锌负极的循环性能。",
+        "We are pleased to share our Angewandte Chemie International Edition publication on Dendrite Issues for Zinc Anodes in a Flexible Cell Configuration for Zinc-Based Wearable Energy-Storage Devices, bringing zinc-anode insights closer to flexible energy storage.": "课题组在 <strong><em>Angewandte Chemie International Edition</em></strong> 发表论文《<strong>Dendrite Issues for Zinc Anodes in a Flexible Cell Configuration for Zinc-Based Wearable Energy-Storage Devices</strong>》，探讨锌负极研究成果在柔性储能器件中的应用。",
+        "We are pleased to announce our publication analyzing dendrite issues for zinc anodes in flexible zinc-based wearable energy-storage devices. The work connects flexible-cell configuration with zinc-anode stability.": "课题组发表的研究分析了柔性锌基可穿戴储能器件中的锌负极枝晶问题，探讨了柔性电池构型与锌负极稳定性之间的联系。",
+        "Published in Nature Communications, Tailoring the Metal Electrode Morphology via Electrochemical Protocol Optimization for Long-Lasting Aqueous Zinc Batteries connects electrochemical protocols with longer-lasting zinc batteries.": "课题组在 <strong><em>Nature Communications</em></strong> 发表论文《<strong>Tailoring the Metal Electrode Morphology via Electrochemical Protocol Optimization for Long-Lasting Aqueous Zinc Batteries</strong>》，探讨如何通过优化电化学操作方案延长锌电池寿命。",
+        "We are pleased to announce our publication on tailoring metal-electrode morphology through electrochemical protocol optimization for long-lasting aqueous zinc batteries. The study links protocol design with controlled morphology and durable cycling.": "课题组发表的研究探讨了如何通过优化电化学操作方案调控金属电极形貌，延长水系锌电池寿命。研究揭示了操作方案设计、电极形貌调控与长期循环稳定性之间的联系。",
+        "Our Joule article, “Soft Shorts” Hidden in Zinc Metal Anode Research, calls attention to subtle short-circuit pathways that can change how aqueous zinc batteries are evaluated.": "课题组在 <strong><em>Joule</em></strong> 发表论文《<strong>“Soft Shorts” Hidden in Zinc Metal Anode Research</strong>》，提醒研究人员关注不易察觉的短路路径及其对水系锌电池性能评估的影响。",
+        "We are pleased to announce our publication examining hidden soft shorts in zinc-metal-anode research. The article emphasizes the importance of identifying subtle short-circuit pathways when evaluating aqueous zinc batteries.": "课题组发表的文章探讨了锌金属负极研究中隐藏的软短路现象，强调在评估水系锌电池性能时识别隐蔽短路路径的重要性。",
+        "We are pleased to highlight our Advanced Energy Materials study, Calendar Life of Zn Batteries Based on Zn Anode with Zn Powder/Current Collector Structure, which explores an architecture for extending zinc-battery lifetime.": "课题组在 <strong><em>Advanced Energy Materials</em></strong> 发表论文《<strong>Calendar Life of Zn Batteries Based on Zn Anode with Zn Powder/Current Collector Structure</strong>》，探讨了有助于延长锌电池寿命的负极结构。",
+        "We are pleased to announce our publication on the calendar life of zinc batteries using a zinc powder/current-collector structure. The work examines how anode architecture can support long-term battery operation.": "课题组发表了关于采用锌粉与集流体复合结构的锌电池日历寿命的研究，探讨了负极结构如何支持电池长期运行。",
+        "In EcoMat, our review Dendrites Issues and Advances in Zn Anode for Aqueous Rechargeable Zn-Based Batteries maps the challenges and promising routes toward more reliable zinc anodes.": "课题组在 <strong><em>EcoMat</em></strong> 发表综述《<strong>Dendrites Issues and Advances in Zn Anode for Aqueous Rechargeable Zn-Based Batteries</strong>》，梳理了提高锌负极可靠性面临的挑战及有前景的解决途径。",
+        "We are pleased to announce our review of dendrite issues and advances in zinc anodes for aqueous rechargeable zinc-based batteries. The article summarizes mechanisms, characterization, and mitigation strategies.": "课题组发表综述，介绍可充电水系锌基电池的锌负极枝晶问题及研究进展，总结了枝晶形成机制、表征方法与抑制策略。",
+        "Our research on Engineering Cellulose Nanofibre Suspensions to Control Filtration Resistance and Sheet Permeability appeared in Cellulose, linking suspension engineering with tunable sheet performance.": "课题组论文《<strong>Engineering Cellulose Nanofibre Suspensions to Control Filtration Resistance and Sheet Permeability</strong>》已在 <strong><em>Cellulose</em></strong> 发表，介绍了如何通过设计悬浮液调控片材性能。",
+        "We are pleased to announce our publication on engineering cellulose nanofibre suspensions to control filtration resistance and sheet permeability. The study connects suspension design with tunable filtration and sheet properties.": "课题组发表的研究探讨了如何调控纤维素纳米纤维悬浮液，以控制过滤阻力和片材渗透性，揭示了悬浮液设计与过滤性能及片材性能之间的联系。",
+        "A new paper in Journal of Materials Chemistry A, Cyclized-Polyacrylonitrile Modified Carbon Nanofiber Interlayers Enabling Strong Trapping of Polysulfides in Lithium-Sulfur Batteries, presents an interlayer strategy for stronger polysulfide control.": "课题组在 <strong><em>Journal of Materials Chemistry A</em></strong> 发表论文《<strong>Cyclized-Polyacrylonitrile Modified Carbon Nanofiber Interlayers Enabling Strong Trapping of Polysulfides in Lithium-Sulfur Batteries</strong>》，提出了一种利用中间层增强多硫化物捕获能力的策略。",
+        "We are pleased to announce our publication on cyclized-polyacrylonitrile-modified carbon-nanofibre interlayers for strong polysulfide trapping in lithium-sulfur batteries. The work develops an interlayer strategy for improved sulfur electrochemistry.": "课题组发表的研究采用环化聚丙烯腈改性的碳纳米纤维中间层，在锂硫电池中高效捕获多硫化物，为改善硫的电化学性能提供了中间层设计策略。",
         'New Publication in Advanced Science': 'Advanced Science 发表新论文',
         'New Publication in Advanced Energy Materials': 'Advanced Energy Materials 发表新论文',
         'New Publication in Science Advances': 'Science Advances 发表新论文',
@@ -242,10 +306,10 @@
         'Please send your application to Prof. Qing Li (liqing@um.edu.mo), and indicate the position you are applying for in the email subject line.': '请将个人简历和研究兴趣简介发送至<a href="mailto:liqing@um.edu.mo">李清教授（liqing@um.edu.mo）</a>，并在邮件主题中注明申请岗位。',
         'Address: University Avenue, Taipa, Macau, China': '地址：中国澳门氹仔大学大马路',
         'University of Macau Research Building (N23)': '澳门大学研究大楼（N23）',
-        'Tel: +853 8822 4142': '电话：+853 8822 4142',
+        'Tel: +853 8822 4142': '电话：<a href="tel:+85388224142">+853 8822 4142</a>',
         'Fax: +853 8822 2454': '传真：+853 8822 2454',
-        'Email: liqing@um.edu.mo': '邮箱：liqing@um.edu.mo',
-        'General enquiries: iapme.enquiry@um.edu.mo': '一般咨询：iapme.enquiry@um.edu.mo'
+        'Email: liqing@um.edu.mo': '邮箱：<a href="mailto:liqing@um.edu.mo">liqing@um.edu.mo</a>',
+        'General enquiries: iapme.enquiry@um.edu.mo': '一般咨询：<a href="mailto:iapme.enquiry@um.edu.mo">iapme.enquiry@um.edu.mo</a>'
     };
 
     const translations = Object.keys(rawTranslations).reduce((result, key) => {
@@ -255,7 +319,7 @@
 
     // English is the default; visitors may explicitly choose Chinese.
     let currentLanguage = 'en';
-    let applying = false;
+    const originals = new WeakMap();
 
     function normalize(value) {
         return String(value || '').replace(/\s+/g, ' ').trim();
@@ -278,86 +342,85 @@
             toggle = document.createElement('button');
             toggle.className = 'language-toggle splash-language-toggle';
             toggle.type = 'button';
-            document.body.appendChild(toggle);
+            document.querySelector('.splash-bar').appendChild(toggle);
         }
 
         toggle.addEventListener('click', function () {
             setLanguage(currentLanguage === 'en' ? 'zh' : 'en');
-            const navLinks = document.querySelector('.nav-links');
-            const menuButton = document.querySelector('.mobile-menu-btn');
-            if (navLinks) navLinks.classList.remove('active');
-            if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
+            try {
+                localStorage.setItem(STORAGE_KEY, currentLanguage);
+            } catch {
+                // The switch still works for this page if storage is disabled.
+            }
         });
         return toggle;
     }
 
-    function collectTranslatableElements() {
+    function translate(root = document) {
+        const zh = currentLanguage === 'zh';
         const selector = 'h1,h2,h3,h4,h5,p,li,a,button,span,strong,em';
-        document.querySelectorAll(selector).forEach(element => {
-            if (element.classList.contains('language-toggle') || element.closest('.language-toggle')) return;
-            if (element.dataset.i18nEn) return;
-
-            const textKey = normalize(element.textContent);
-            const htmlKey = normalize(element.innerHTML);
-            // Navigation list items contain links; translate the link itself
-            // so the href and structure are never replaced.
-            if (element.tagName === 'LI' && element.querySelector('a')) return;
-            // Parent elements are safe only when an explicit full translation
-            // exists. This allows bios with <em> tags while avoiding partial
-            // translations that would destroy nested markup.
-            if (element.children.length > 0 && !translations[textKey] && !translations[htmlKey]) return;
-            if (translations[textKey] || translations[htmlKey]) {
-                element.dataset.i18nEn = element.innerHTML;
-                element.dataset.i18nKey = translations[textKey] ? textKey : htmlKey;
+        root.querySelectorAll(selector).forEach(element => {
+            if (element.matches('.language-toggle, .rotation-toggle, .institute-profile-button, .profile-detail-card h4, .list-feedback [role="status"]')) return;
+            if (element.tagName === 'LI' && element.querySelector('a, button')) return;
+            // Only replace a block with nested markup when its entire text matches.
+            // Keep the English markup so links and emphasis survive a round trip.
+            let entry = originals.get(element);
+            if (!entry) {
+                const key = normalize(element.textContent);
+                if (!Object.hasOwn(translations, key)) return;
+                entry = { english: element.innerHTML, chinese: translations[key] };
+                originals.set(element, entry);
             }
+            const html = zh ? entry.chinese : entry.english;
+            if (element.innerHTML !== html) element.innerHTML = html;
         });
-    }
 
-    function translateElements() {
-        document.querySelectorAll('[data-i18n-en]').forEach(element => {
-            const original = element.dataset.i18nEn;
-            const key = element.dataset.i18nKey || normalize(original);
-            const translation = translations[key];
-            if (!translation) return;
-            element.innerHTML = currentLanguage === 'zh' ? translation : original;
+        root.querySelectorAll('[aria-label]').forEach(element => {
+            const label = element.dataset.englishLabel || element.getAttribute('aria-label');
+            const slide = label.match(/^Show slide (\d+)$/);
+            const translated = slide ? `显示第 ${slide[1]} 张图片` : translations[label];
+            if (!translated) return;
+            element.dataset.englishLabel = label;
+            element.setAttribute('aria-label', zh ? translated : label);
         });
-    }
 
-    function updateToggle(toggle) {
-        toggle.textContent = currentLanguage === 'en' ? '中文' : 'English';
-        toggle.setAttribute('aria-label', currentLanguage === 'en' ? 'Switch to Chinese' : '切换到英文');
-        toggle.setAttribute('title', currentLanguage === 'en' ? 'Switch to Chinese' : 'Switch to English');
+        const dates = root.querySelectorAll('time[datetime]');
+        if (dates.length) {
+            const format = new Intl.DateTimeFormat(zh ? 'zh-CN' : 'en-US', {
+                year: 'numeric', month: 'short', day: '2-digit', timeZone: 'UTC'
+            });
+            dates.forEach(time => {
+                const date = new Date(time.dateTime);
+                if (!Number.isNaN(date.getTime())) time.textContent = format.format(date);
+            });
+        }
     }
 
     function setLanguage(language) {
         currentLanguage = language === 'zh' ? 'zh' : 'en';
-        localStorage.setItem(STORAGE_KEY, currentLanguage);
-        document.documentElement.lang = currentLanguage === 'zh' ? 'zh-CN' : 'en';
+        const zh = currentLanguage === 'zh';
+        document.documentElement.lang = zh ? 'zh-CN' : 'en';
         document.body.dataset.language = currentLanguage;
-
-        if (!applying) {
-            applying = true;
-            collectTranslatableElements();
-            translateElements();
-            applying = false;
-        }
-
-        document.querySelectorAll('.language-toggle').forEach(updateToggle);
+        translate();
+        const toggle = document.querySelector('.language-toggle');
+        toggle.textContent = zh ? 'English' : '中文';
+        toggle.setAttribute('aria-label', zh ? '切换到英文' : 'Switch to Chinese');
+        toggle.title = toggle.getAttribute('aria-label');
         window.dispatchEvent(new CustomEvent('siteLanguageChanged', { detail: { language: currentLanguage } }));
     }
 
     function initialize() {
         ensureToggle();
-        const saved = localStorage.getItem(STORAGE_KEY);
-        setLanguage(saved === 'zh' ? 'zh' : 'en');
+        let saved;
+        try {
+            saved = localStorage.getItem(STORAGE_KEY);
+        } catch {
+            // English is the default when storage is unavailable.
+        }
+        setLanguage(saved);
     }
 
-    window.applySiteLanguage = function () {
-        setLanguage(currentLanguage);
-    };
-    window.getSiteLanguage = function () {
-        return currentLanguage;
-    };
-
+    window.applySiteLanguage = translate;
+    window.getSiteLanguage = () => currentLanguage;
     document.addEventListener('DOMContentLoaded', initialize);
 })();

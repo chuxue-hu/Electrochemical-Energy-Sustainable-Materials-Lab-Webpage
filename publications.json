@@ -9,6 +9,7 @@
       "date": "2026-12-13",
       "doi": "https://doi.org/10.1002/advs.79299",
       "image": "images/2026-12-13-advs-hydrogel-zn-anodes.jpg",
+      "thumbnail": "images/thumbs/2026-12-13-advs-hydrogel-zn-anodes.webp",
       "abstract": "Flexible aqueous zinc-ion batteries hold great promise for wearable energy storage systems. However, the development of mechanically resilient zinc anodes remains challenging due to severe interfacial instability under repeated deformation and cycling. Conventional protective layers often suffer from insufficient interfacial adhesion and limited mechanical adaptability, resulting in delamination, heterogeneous Zn deposition, and premature battery failure. Herein, we develop an ultrathin tough hydrogel protective layer (AT-gel@Zn) with enhanced interfacial adhesion through a molecular bridging strategy for stabilizing flexible Zn anodes. By employing a bifunctional coupling agent, the hydrogel network is chemically anchored onto the Zn surface and covalently integrated into the polymer matrix, establishing a robust and adaptive Zn/hydrogel interface. This molecularly engineered interface synergistically regulates Zn<sup>2+</sup> transport, redistributes interfacial electric fields, and buffers mechanical stress, enabling dendrite-free Zn deposition under dynamic deformation. The AT-gel@Zn symmetric cell delivers stable cycling exceeding 600 h. The assembled AT-gel@Zn||CuVO full battery exhibits excellent long-term durability, maintaining 64.2% capacity retention after 6000 cycles at 6.0 A g<sup>−1</sup>, while flexible pouch cells retain reliable operation under repeated bending conditions. This work provides a molecular-level interfacial engineering strategy for constructing mechanically robust and durable Zn anodes toward flexible aqueous energy storage systems."
     },
     {
@@ -20,6 +21,7 @@
       "date": "2026-11-09",
       "doi": "https://doi.org/10.26599/EMD.2026.9370111",
       "image": "images/2026-11-09-EMD.png",
+      "thumbnail": "images/thumbs/2026-11-09-EMD.webp",
       "abstract": "A nanoscale TiO<sub>2</sub> coating improves the air stability of Li<sub>5</sub>FeO<sub>4</sub> prelithiation additives while preserving lithium release. The coated additive compensates for initial lithium loss, and LiFePO<sub>4</sub>/graphite pouch cells retained 60% of their capacity after 2,000 cycles."
     },
     {
@@ -31,6 +33,7 @@
       "date": "2026-12-31",
       "doi": "https://doi.org/10.1002/anie.4798889",
       "image": "images/2026-12-31-zn-iodine-flow.jpg",
+      "thumbnail": "images/thumbs/2026-12-31-zn-iodine-flow.webp",
       "abstract": "Solvation reconfiguration and chloride activation enable two-electron iodine chemistry in Zn–iodine flow batteries, targeting higher energy density and reversibility."
     },
     {
@@ -42,6 +45,7 @@
       "date": "2026-12-31",
       "doi": "https://doi.org/10.1002/advs.202524374",
       "image": "images/2026-12-30-alkaline-flow-membrane.png",
+      "thumbnail": "images/thumbs/2026-12-30-alkaline-flow-membrane.webp",
       "abstract": "Fixed-linkage membranes create ultra-stable ion-transport channels for long-life alkaline flow batteries."
     },
     {
@@ -53,6 +57,7 @@
       "date": "2026-12-31",
       "doi": "https://doi.org/10.1002/aenm.70899",
       "image": "images/2026-12-29-trace-electrolyte-additives.jpg",
+      "thumbnail": "images/thumbs/2026-12-29-trace-electrolyte-additives.webp",
       "abstract": "Trace-amount electrolyte additives are engineered to improve the operation of aqueous zinc batteries."
     },
     {
@@ -64,6 +69,7 @@
       "date": "2026-12-31",
       "doi": "https://doi.org/10.1126/sciadv.aeb4498",
       "image": "images/2026-12-28-aqueous-battery-electrolyte.jpg",
+      "thumbnail": "images/thumbs/2026-12-28-aqueous-battery-electrolyte.webp",
       "abstract": "Electrolyte design principles are discussed for aqueous batteries, linking chemistry to electrochemical performance."
     },
     {
@@ -75,6 +81,7 @@
       "date": "2025-12-31",
       "doi": "https://doi.org/10.26599/EMD.2025.9370076",
       "image": "images/2025-12-31-cellulose-energy-storage.png",
+      "thumbnail": "images/thumbs/2025-12-31-cellulose-energy-storage.webp",
       "abstract": "The transformative potential of cellulose is examined across emerging energy-storage systems."
     },
     {
@@ -86,6 +93,7 @@
       "date": "2024-12-31",
       "doi": "https://doi.org/10.1021/acs.nanolett.4c00101",
       "image": "images/2024-12-31-zinc-powder-anodes.png",
+      "thumbnail": "images/thumbs/2024-12-31-zinc-powder-anodes.webp",
       "abstract": "Zinc powder anodes are evaluated as a rechargeable aqueous zinc-battery architecture."
     },
     {
@@ -97,6 +105,7 @@
       "date": "2023-12-31",
       "doi": "https://doi.org/10.1021/acsnano.3c07848",
       "image": "images/2023-12-31-znse-textured-anode.png",
+      "thumbnail": "images/thumbs/2023-12-31-znse-textured-anode.webp",
       "abstract": "Crystal-orientation engineering of textured ZnSe is used to accelerate interfacial kinetics at zinc anodes."
     },
     {
@@ -108,6 +117,7 @@
       "date": "2023-12-31",
       "doi": "https://doi.org/10.1016/j.scib.2023.04.020",
       "image": "images/2023-12-30-zn-li-temperature.png",
+      "thumbnail": "images/thumbs/2023-12-30-zn-li-temperature.webp",
       "abstract": "Temperature-dependent chemistry is compared for Zn and Li, clarifying distinct interfacial and reaction behavior."
     },
     {
@@ -119,6 +129,7 @@
       "date": "2022-12-31",
       "doi": "https://doi.org/10.1002/smll.202201045",
       "image": "images/2022-12-31-thin-separator-zn-anode.png",
+      "thumbnail": "images/thumbs/2022-12-31-thin-separator-zn-anode.webp",
       "abstract": "A thin separator is used to modify the Zn interface and stabilize zinc-anode cycling."
     },
     {
@@ -130,6 +141,7 @@
       "date": "2022-12-31",
       "doi": "https://doi.org/10.1002/anie.202202780",
       "image": "images/2022-12-30-flexible-zn-anode.png",
+      "thumbnail": "images/thumbs/2022-12-30-flexible-zn-anode.webp",
       "abstract": "A flexible cell configuration is analyzed to clarify dendrite issues in zinc anodes for wearable storage."
     },
     {
@@ -141,6 +153,7 @@
       "date": "2022-12-31",
       "doi": "https://doi.org/10.1038/s41467-022-31461-7",
       "image": "images/2022-12-29-metal-electrode-morphology.png",
+      "thumbnail": "images/thumbs/2022-12-29-metal-electrode-morphology.webp",
       "abstract": "Electrochemical protocol optimization tailors metal-electrode morphology for long-lasting aqueous zinc batteries."
     },
     {
@@ -152,6 +165,7 @@
       "date": "2022-12-31",
       "doi": "https://doi.org/10.1016/j.joule.2021.12.009",
       "image": "images/2022-12-28-soft-shorts-zinc.png",
+      "thumbnail": "images/thumbs/2022-12-28-soft-shorts-zinc.webp",
       "abstract": "This commentary examines hidden soft short circuits in zinc-metal-anode research and their implications for interpreting electrochemical measurements. It draws attention to the importance of recognizing these subtle short-circuit pathways when evaluating zinc-anode cycling and the reliability of reported battery performance."
     },
     {
@@ -163,6 +177,7 @@
       "date": "2021-12-31",
       "doi": "https://doi.org/10.1002/aenm.202003931",
       "image": "images/2021-12-31-zn-powder-current-collector.png",
+      "thumbnail": "images/thumbs/2021-12-31-zn-powder-current-collector.webp",
       "abstract": "A Zn powder/current-collector architecture is studied to extend the calendar life of zinc batteries."
     },
     {
@@ -174,6 +189,7 @@
       "date": "2020-12-31",
       "doi": "https://doi.org/10.1002/eom2.12035",
       "image": "images/2020-12-31-zn-dendrites-ecomat.png",
+      "thumbnail": "images/thumbs/2020-12-31-zn-dendrites-ecomat.webp",
       "abstract": "Dendrite mechanisms and mitigation advances are reviewed for aqueous rechargeable zinc anodes."
     },
     {
@@ -185,6 +201,7 @@
       "date": "2016-12-31",
       "doi": "https://doi.org/10.1007/s10570-015-0790-0",
       "image": "images/2016-12-31-cellulose-nanofibre.png",
+      "thumbnail": "images/thumbs/2016-12-31-cellulose-nanofibre.webp",
       "abstract": "Cellulose nanofibre suspension engineering is used to tune filtration resistance and sheet permeability."
     },
     {
@@ -196,6 +213,7 @@
       "date": "2016-12-30",
       "doi": "https://doi.org/10.1039/C6TA03918A",
       "image": "images/2016-12-30-cpan-carbon-nanofiber.png",
+      "thumbnail": "images/thumbs/2016-12-30-cpan-carbon-nanofiber.webp",
       "abstract": "Cyclized-polyacrylonitrile-modified carbon-nanofibre interlayers trap polysulfides in lithium–sulfur batteries."
     }
   ]

@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/thumbs/group_logo.webp" type="image/webp">
+    <meta name="description" content="Photos of lab activities, academic visits, invited talks and conferences from the Electrochemical Energy &amp; Sustainable Materials Lab.">
     <title>Gallery | Electrochemical Energy & Sustainable Materials Lab</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="mobile-styles.css">
     <script>
         var _hmt = _hmt || [];
@@ -19,15 +20,14 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header>
         <nav class="navbar">
             <div class="logo">
                 <a href="https://www.um.edu.mo/" aria-label="University of Macau Link">
-                    <img src="logo/UM_logo_transparent.png" alt="University of Macau">
+                    <img width="240" height="200" src="logo/UM_logo_transparent.webp" alt="University of Macau">
                 </a>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <i class="fas fa-bars"></i>
-                </button>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
             </div>
             <ul class="nav-links">
                 <li><a href="home.html">Home</a></li>
@@ -40,14 +40,14 @@
         </nav>
     </header>
 
-    <main class="gallery-page">
-        <h1>Photo Gallery</h1>
-        
-        <div class="gallery-filters">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="group">Group Photos</button>
-            <button class="filter-btn" data-filter="events">Events</button>
-            <button class="filter-btn" data-filter="research">Research</button>
+    <main id="main" tabindex="-1" class="gallery-page">
+        <h1 id="gallery-title">Photo Gallery</h1>
+
+        <div class="gallery-filters" role="group" aria-labelledby="gallery-title">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="group" aria-pressed="false">Group Photos</button>
+            <button type="button" class="filter-btn" data-filter="events" aria-pressed="false">Events</button>
+            <button type="button" class="filter-btn" data-filter="research" aria-pressed="false">Research</button>
         </div>
 
         <div class="timeline">
@@ -56,7 +56,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Dec 2026</span>
                         <span class="category-tag">Events</span>
-                        <img src="gallery/2026-12-prof-feiyu-kang-visit-um.jpg" alt="Prof. Feiyu Kang from Tsinghua University visiting UM with Prof. Qing Li" loading="lazy" decoding="async">
+                        <img width="825" height="1100" src="gallery/thumbs/2026-12-prof-feiyu-kang-visit-um.webp" data-full="gallery/2026-12-prof-feiyu-kang-visit-um.jpg" alt="Prof. Feiyu Kang from Tsinghua University visiting UM with Prof. Qing Li" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Prof. Feiyu Kang Visited UM</h3>
                             <p>Prof. Feiyu Kang from Tsinghua University visited the University of Macau.</p>
@@ -70,7 +70,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Dec 2026</span>
                         <span class="category-tag">Events</span>
-                        <img src="gallery/2026-12-prof-guohua-chen-visit-iapme.jpg" alt="Prof. Guohua Chen from HKUST visiting IAPME with Prof. Qing Li" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/2026-12-prof-guohua-chen-visit-iapme.webp" data-full="gallery/2026-12-prof-guohua-chen-visit-iapme.jpg" alt="Prof. Guohua Chen from HKUST visiting IAPME with Prof. Qing Li" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Prof. Guohua Chen Visited IAPME</h3>
                             <p>Prof. Guohua Chen from HKUST, Prof. Qing Li's MPhil supervisor, visited IAPME.</p>
@@ -84,7 +84,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Dec 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/2026-12-sicc-13-singapore-invited-talk.jpg" alt="Prof. Qing Li giving an invited talk at SICC-13 in Singapore" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/2026-12-sicc-13-singapore-invited-talk.webp" data-full="gallery/2026-12-sicc-13-singapore-invited-talk.jpg" alt="Prof. Qing Li giving an invited talk at SICC-13 in Singapore" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk at SICC-13 in Singapore</h3>
                             <p>Prof. Li gave an invited talk at the 13th Singapore International Chemistry Conference (SICC-13) in Singapore.</p>
@@ -98,7 +98,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Nov 2026</span>
                         <span class="category-tag">Events</span>
-                        <img src="gallery/2026-11. Prof. Yan HUANG from HITSZ visited IAPME..jpg" alt="Prof. Yan Huang visiting IAPME" loading="lazy" decoding="async">
+                        <img width="825" height="1100" src="gallery/thumbs/2026-11-prof-yan-huang-from-hitsz-visited-iapme.webp" data-full="gallery/2026-11. Prof. Yan HUANG from HITSZ visited IAPME..jpg" alt="Prof. Yan Huang visiting IAPME" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Prof. Yan Huang Visited IAPME</h3>
                             <p>Prof. Yan Huang from Harbin Institute of Technology, Shenzhen visited IAPME.</p>
@@ -112,7 +112,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Nov 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/Invited talk in 第24次全国电化学大会, The 24th National Electrochemical Congress in 2026 Nov.jpg" alt="Invited Talk at the 24th National Electrochemical Congress" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/invited-talk-in-24-the-24th-national-electrochemical-congress-in-2026-nov.webp" data-full="gallery/Invited talk in 第24次全国电化学大会, The 24th National Electrochemical Congress in 2026 Nov.jpg" alt="Invited Talk at the 24th National Electrochemical Congress" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk at the 24th National Electrochemical Congress</h3>
                             <p>An invited talk at the 24th National Electrochemical Congress.</p>
@@ -127,7 +127,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Oct 2026</span>
                         <span class="category-tag">Events</span>
-                        <img src="gallery/2026 Oct-Prof. Li was named an Outstanding Individual for her contributions to standards compilation work..jpg" alt="Outstanding Individual in Standards Compilation" loading="lazy" decoding="async">
+                        <img width="900" height="600" src="gallery/thumbs/2026-oct-prof-li-was-named-an-outstanding-individual-for-her-contributions-to-standards-compilation-work.webp" data-full="gallery/2026 Oct-Prof. Li was named an Outstanding Individual for her contributions to standards compilation work..jpg" alt="Outstanding Individual in Standards Compilation" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Outstanding Individual in Standards Compilation</h3>
                             <p>Prof. Li was named an Outstanding Individual for her contributions to standards compilation work.</p>
@@ -141,7 +141,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Oct 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/2026 Oct-Invited talk in Shenzhen-第六届先进电池产业集群论坛.jpg" alt="Invited Talk in Shenzhen" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/2026-oct-invited-talk-in-shenzhen.webp" data-full="gallery/2026 Oct-Invited talk in Shenzhen-第六届先进电池产业集群论坛.jpg" alt="Invited Talk in Shenzhen" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk in Shenzhen</h3>
                             <p>Prof. Li gave an invited talk at the 6th Advanced Battery Industry Cluster Forum in Shenzhen.</p>
@@ -155,7 +155,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Aug 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/2026 Aug-Co chair of one session in IAPME Symposium.jpg" alt="Session Co-chair at the IAPME Symposium" loading="lazy" decoding="async">
+                        <img width="900" height="600" src="gallery/thumbs/2026-aug-co-chair-of-one-session-in-iapme-symposium.webp" data-full="gallery/2026 Aug-Co chair of one session in IAPME Symposium.jpg" alt="Session Co-chair at the IAPME Symposium" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Session Co-chair at the IAPME Symposium</h3>
                             <p>Prof. Li co-chaired a session at the IAPME Symposium.</p>
@@ -169,7 +169,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Jul 2025</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/2025 July Invited talk in Singapore-AMIC 2025.jpg" alt="Invited Talk at AMIC 2025 in Singapore" loading="lazy" decoding="async">
+                        <img width="900" height="600" src="gallery/thumbs/2025-july-invited-talk-in-singapore-amic-2025.webp" data-full="gallery/2025 July Invited talk in Singapore-AMIC 2025.jpg" alt="Invited Talk at AMIC 2025 in Singapore" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk at AMIC 2025 in Singapore</h3>
                             <p>Prof. Li gave an invited talk at AMIC 2025 in Singapore.</p>
@@ -183,7 +183,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Aug 2026</span>
                         <span class="category-tag">Events</span>
-                        <img src="gallery/Friends visit in UM-2026 Aug.jpg" alt="Friends Visiting UM" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/friends-visit-in-um-2026-aug.webp" data-full="gallery/Friends visit in UM-2026 Aug.jpg" alt="Friends Visiting UM" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Friends Visiting UM</h3>
                             <p>Friends visiting the University of Macau.</p>
@@ -197,7 +197,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Aug 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/Invited talk and host in Hong Kong-2026 Aug.jpg" alt="Invited Talk and Hosting in Hong Kong" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/invited-talk-and-host-in-hong-kong-2026-aug.webp" data-full="gallery/Invited talk and host in Hong Kong-2026 Aug.jpg" alt="Invited Talk and Hosting in Hong Kong" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk and Hosting in Hong Kong</h3>
                             <p>Academic exchange in Hong Kong.</p>
@@ -211,7 +211,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Jul 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/Invited talk in Chengdu-2026 Jul.jpg" alt="Invited Talk in Chengdu" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/invited-talk-in-chengdu-2026-jul.webp" data-full="gallery/Invited talk in Chengdu-2026 Jul.jpg" alt="Invited Talk in Chengdu" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk in Chengdu</h3>
                             <p>An invited academic talk in Chengdu.</p>
@@ -225,7 +225,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Jun 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/Invited talk in CUHK 2026 Jun.jpg" alt="Invited Talk at CUHK" loading="lazy" decoding="async">
+                        <img width="825" height="1100" src="gallery/thumbs/invited-talk-in-cuhk-2026-jun.webp" data-full="gallery/Invited talk in CUHK 2026 Jun.jpg" alt="Invited Talk at CUHK" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk at CUHK</h3>
                             <p>An invited talk at The Chinese University of Hong Kong.</p>
@@ -239,7 +239,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">2026</span>
                         <span class="category-tag">Events</span>
-                        <img src="gallery/2026 Spring Festival Celebration in UM MLC.jpg" alt="Spring Festival Celebration at UM MLC" loading="lazy" decoding="async">
+                        <img width="900" height="600" src="gallery/thumbs/2026-spring-festival-celebration-in-um-mlc.webp" data-full="gallery/2026 Spring Festival Celebration in UM MLC.jpg" alt="Spring Festival Celebration at UM MLC" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Spring Festival Celebration at UM MLC</h3>
                             <p>Celebrating the Spring Festival at the University of Macau MLC.</p>
@@ -252,7 +252,7 @@
                 <div class="gallery-card">
                     <div class="gallery-image">
                         <span class="category-tag">Group Photos</span>
-                        <img src="gallery/group_photo1.jpg" alt="Lab Group Photo 1" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/group-photo1.webp" data-full="gallery/group_photo1.jpg" alt="Lab Group Photo 1" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Lab Group Photo 1</h3>
                             <p>Our lab members together.</p>
@@ -265,7 +265,7 @@
                 <div class="gallery-card">
                     <div class="gallery-image">
                         <span class="category-tag">Group Photos</span>
-                        <img src="gallery/group_photo2.jpg" alt="Lab Group Photo 2" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/group-photo2.webp" data-full="gallery/group_photo2.jpg" alt="Lab Group Photo 2" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Lab Group Photo 2</h3>
                             <p>Our lab members together.</p>
@@ -279,7 +279,7 @@
                     <div class="gallery-image">
                         <span class="date-tag">Oct 2026</span>
                         <span class="category-tag">Research</span>
-                        <img src="gallery/Invited Talk in Huaian.jpg" alt="Invited Talk in Huai'an" loading="lazy" decoding="async">
+                        <img width="900" height="675" src="gallery/thumbs/invited-talk-in-huaian.webp" data-full="gallery/Invited Talk in Huaian.jpg" alt="Invited Talk in Huai'an" loading="lazy" decoding="async">
                         <div class="image-overlay">
                             <h3>Invited Talk in Huai'an</h3>
                             <p>An invited academic talk in Huai'an.</p>
@@ -288,19 +288,31 @@
                 </div>
             </div>
         </div>
+
+        <dialog class="gallery-lightbox" aria-labelledby="photo-title" aria-describedby="photo-description">
+            <button type="button" class="lightbox-close" aria-label="Close" autofocus>×</button>
+            <div class="lightbox-counter"></div>
+            <img class="lightbox-photo" alt="">
+            <button type="button" class="lightbox-prev" aria-label="Previous photo">←</button>
+            <div class="lightbox-caption" aria-live="polite" aria-atomic="true">
+                <strong id="photo-title"></strong>
+                <div id="photo-description"></div>
+            </div>
+            <button type="button" class="lightbox-next" aria-label="Next photo">→</button>
+        </dialog>
     </main>
 
     <footer>
-        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img src="logo/UM_logo.png" alt="University of Macau" loading="lazy" decoding="async"></a></div>
+        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img width="380" height="327" src="logo/UM_logo.webp" alt="University of Macau" loading="lazy" decoding="async"></a></div>
         <div class="contact-info">
             <div class="contact-copy">
                 <h3>Contact Us</h3>
                 <p>Address: University Avenue, Taipa, Macau, China</p>
                 <p>University of Macau Research Building (N23)</p>
-                <p>Tel: +853 8822 4142</p>
+                <p>Tel: <a href="tel:+85388224142">+853 8822 4142</a></p>
                 <p>Fax: +853 8822 2454</p>
-                <p>Email: liqing@um.edu.mo</p>
-                <p>General enquiries: iapme.enquiry@um.edu.mo</p>
+                <p>Email: <a href="mailto:liqing@um.edu.mo">liqing@um.edu.mo</a></p>
+                <p>General enquiries: <a href="mailto:iapme.enquiry@um.edu.mo">iapme.enquiry@um.edu.mo</a></p>
             </div>
             <div class="wechat-card">
                 <img src="images/liqing_research.png" alt="Scan to follow the Electrochemical Energy & Sustainable Materials Lab WeChat account" loading="lazy" decoding="async">

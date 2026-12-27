@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/thumbs/group_logo.webp" type="image/webp">
+    <meta name="description" content="Meet Prof. Qing Li and the researchers and students working on energy storage and sustainable materials at the University of Macau.">
     <title>Team | Electrochemical Energy & Sustainable Materials Lab</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="mobile-styles.css">
     <script>
         var _hmt = _hmt || [];
@@ -19,15 +20,14 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header>
         <nav class="navbar">
             <div class="logo">
                 <a href="https://www.um.edu.mo/" aria-label="University of Macau Link">
-                    <img src="logo/UM_logo_transparent.png" alt="University of Macau">
+                    <img width="240" height="200" src="logo/UM_logo_transparent.webp" alt="University of Macau">
                 </a>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <i class="fas fa-bars"></i>
-                </button>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
             </div>
             <ul class="nav-links">
                 <li><a href="home.html">Home</a></li>
@@ -40,7 +40,7 @@
         </nav>
     </header>
 
-    <main class="people-page">
+    <main id="main" tabindex="-1" class="people-page">
         <h1>Our Team</h1>
 
         <div class="people-category">
@@ -48,10 +48,10 @@
             <div class="section-container">
                 <div class="pi-card">
                     <div class="pi-image">
-                        <img src="images/liqing.png" alt="Prof. Qing Li">
+                        <img width="147" height="213" src="images/liqing.png" alt="Prof. Qing Li">
                         <div class="social-links pi-profile-links" aria-label="Academic profiles">
                             <a href="mailto:liqing@um.edu.mo" class="social-link" aria-label="Email Prof. Qing Li" title="Email">
-                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#mail"></use></svg>
                             </a>
                             <a href="https://scholar.google.com/citations?user=XRB2rKIAAAAJ&amp;hl=en&amp;oi=ao" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
                                 <img class="profile-logo" src="logo/googlescholar.svg" alt="" aria-hidden="true">
@@ -64,9 +64,9 @@
                             </a>
                         </div>
                         <a class="institute-profile-button" href="https://iapme.um.edu.mo/people/academic-staff/li-qing/" target="_blank" rel="noopener noreferrer">
-                            <i class="fas fa-university" aria-hidden="true"></i>
+                            <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#university"></use></svg>
                             <span>IAPME Profile</span>
-                            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                            <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#external"></use></svg>
                         </a>
                     </div>
                     <div class="pi-info">
@@ -82,7 +82,7 @@
 
                     <div class="pi-profile-details">
                         <section class="profile-detail-card">
-                            <h4><i class="fas fa-graduation-cap"></i> Academic Qualifications</h4>
+                            <h4><svg class="icon" aria-hidden="true"><use href="logo/icons.svg#degree"></use></svg> <span>Academic Qualifications</span></h4>
                             <ul>
                                 <li>Ph.D., Materials Science and Engineering, City University of Hong Kong, 2023 <span class="credential-note">(HKPFS recipient)</span></li>
                                 <li>M.Phil., Chemical and Biomolecular Engineering, The Hong Kong University of Science and Technology, 2017</li>
@@ -92,7 +92,7 @@
                         </section>
 
                         <section class="profile-detail-card">
-                            <h4><i class="fas fa-briefcase"></i> Academic &amp; Professional Experience</h4>
+                            <h4><svg class="icon" aria-hidden="true"><use href="logo/icons.svg#position"></use></svg> <span>Academic &amp; Professional Experience</span></h4>
                             <ul>
                                 <li>Aug 2024–present: Assistant Professor, Institute of Applied Physics and Materials Engineering, University of Macau</li>
                                 <li>2023–2024: Postdoctoral Fellow, Department of Materials and Engineering, City University of Hong Kong <span class="credential-note">(PDFS recipient)</span></li>
@@ -102,7 +102,7 @@
                         </section>
 
                         <section class="profile-detail-card">
-                            <h4><i class="fas fa-award"></i> Honors &amp; Awards</h4>
+                            <h4><svg class="icon" aria-hidden="true"><use href="logo/icons.svg#award"></use></svg> <span>Honors &amp; Awards</span></h4>
                             <ul>
                                 <li>2025 Stanford/Elsevier World’s Top 2% Scientist</li>
                                 <li>2023 Hong Kong RGC Postdoctoral Fellowship, University Grants Committee (Hong Kong)</li>
@@ -121,7 +121,7 @@
             <h2>Postdoctoral Researchers</h2>
             <div class="members-grid">
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/guo_jinhua.jpg" alt="Jinhua Guo"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="543" src="images/thumbs/guo_jinhua.webp" alt="Jinhua Guo"></div>
                     <div class="member-info">
                         <h3>Jinhua Guo</h3>
                         <p class="period">Postdoctoral Researcher</p>
@@ -131,7 +131,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/jiang_zhenjing.jpg" alt="Zhenjing Jiang"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="551" src="images/thumbs/jiang_zhenjing.webp" alt="Zhenjing Jiang"></div>
                     <div class="member-info">
                         <h3>Zhenjing Jiang</h3>
                         <p class="period">Postdoctoral Researcher</p>
@@ -146,7 +146,7 @@
             <h2>Ph.D. Students</h2>
             <div class="members-grid">
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/li_zhaoxin.jpg" alt="Zhaoxin Li"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="390" height="488" src="images/thumbs/li_zhaoxin.webp" alt="Zhaoxin Li"></div>
                     <div class="member-info">
                         <h3>Zhaoxin Li</h3>
                         <p class="period">Ph.D. Student</p>
@@ -156,7 +156,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/jiang_zhenyu.jpg" alt="Zhenyu Jiang"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="399" height="580" src="images/thumbs/jiang_zhenyu.webp" alt="Zhenyu Jiang"></div>
                     <div class="member-info">
                         <h3>Zhenyu Jiang</h3>
                         <p class="period">Ph.D. Student</p>
@@ -166,7 +166,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/liu_shuchang.jpg" alt="Shuchang Liu"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="387" height="580" src="images/thumbs/liu_shuchang.webp" alt="Shuchang Liu"></div>
                     <div class="member-info">
                         <h3>Shuchang Liu</h3>
                         <p class="period">Ph.D. Student</p>
@@ -176,7 +176,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/xia_zhiyuan.jpg" alt="Zhiyuan Xia"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="560" src="images/thumbs/xia_zhiyuan.webp" alt="Zhiyuan Xia"></div>
                     <div class="member-info">
                         <h3>Zhiyuan Xia</h3>
                         <p class="period">Ph.D. Student</p>
@@ -186,7 +186,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/chang_longjun.jpg" alt="Longjun Chang"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="358" height="441" src="images/thumbs/chang_longjun.webp" alt="Longjun Chang"></div>
                     <div class="member-info">
                         <h3>Longjun Chang</h3>
                         <p class="period">Ph.D. Student</p>
@@ -196,7 +196,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/zhang_zhaoyang.jpg" alt="Zhaoyang Zhang"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="420" src="images/thumbs/zhang_zhaoyang.webp" alt="Zhaoyang Zhang"></div>
                     <div class="member-info">
                         <h3>Zhaoyang Zhang</h3>
                         <p class="period">Ph.D. Student</p>
@@ -211,7 +211,7 @@
             <h2>Master's Students</h2>
             <div class="members-grid">
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/fu_yuhua.jpg" alt="Yuhua Fu"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="406" height="580" src="images/thumbs/fu_yuhua.webp" alt="Yuhua Fu"></div>
                     <div class="member-info">
                         <h3>Yuhua Fu</h3>
                         <p class="period">Master's Student</p>
@@ -221,7 +221,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/wang_junqiang.jpg" alt="Junqiang Wang"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="525" src="images/thumbs/wang_junqiang.webp" alt="Junqiang Wang"></div>
                     <div class="member-info">
                         <h3>Junqiang Wang</h3>
                         <p class="period">Master's Student</p>
@@ -231,7 +231,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/zhu_bo.jpg" alt="Bo Zhu"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="499" src="images/thumbs/zhu_bo.webp" alt="Bo Zhu"></div>
                     <div class="member-info">
                         <h3>Bo Zhu</h3>
                         <p class="period">Master's Student</p>
@@ -240,7 +240,7 @@
                 </div>
 
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/liang_wenbo.jpg" alt="Wenbo Liang"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="560" src="images/thumbs/liang_wenbo.webp" alt="Wenbo Liang"></div>
                     <div class="member-info">
                         <h3>Wenbo Liang</h3>
                         <p class="period">Master's Student</p>
@@ -255,7 +255,7 @@
             <h2>Research Assistants</h2>
             <div class="members-grid">
                 <div class="member-card">
-                    <div class="member-photo"><img src="images/hu_biao.jpg" alt="Biao Hu"></div>
+                    <div class="member-photo"><img decoding="async" loading="lazy" width="420" height="315" src="images/thumbs/hu_biao.webp" alt="Biao Hu"></div>
                     <div class="member-info">
                         <h3>Biao Hu</h3>
                         <p class="period">Research Assistant</p>
@@ -269,16 +269,16 @@
     </main>
 
     <footer>
-        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img src="logo/UM_logo.png" alt="University of Macau" loading="lazy" decoding="async"></a></div>
+        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img width="380" height="327" src="logo/UM_logo.webp" alt="University of Macau" loading="lazy" decoding="async"></a></div>
         <div class="contact-info">
             <div class="contact-copy">
                 <h3>Contact Us</h3>
                 <p>Address: University Avenue, Taipa, Macau, China</p>
                 <p>University of Macau Research Building (N23)</p>
-                <p>Tel: +853 8822 4142</p>
+                <p>Tel: <a href="tel:+85388224142">+853 8822 4142</a></p>
                 <p>Fax: +853 8822 2454</p>
-                <p>Email: liqing@um.edu.mo</p>
-                <p>General enquiries: iapme.enquiry@um.edu.mo</p>
+                <p>Email: <a href="mailto:liqing@um.edu.mo">liqing@um.edu.mo</a></p>
+                <p>General enquiries: <a href="mailto:iapme.enquiry@um.edu.mo">iapme.enquiry@um.edu.mo</a></p>
             </div>
             <div class="wechat-card">
                 <img src="images/liqing_research.png" alt="Scan to follow the Electrochemical Energy & Sustainable Materials Lab WeChat account" loading="lazy" decoding="async">
@@ -288,7 +288,6 @@
     </footer>
 
     <script src="nav.js"></script>
-    <script src="script.js"></script>
     <script src="language.js"></script>
 </body>
 </html>

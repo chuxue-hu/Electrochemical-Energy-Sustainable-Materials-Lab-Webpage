@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/thumbs/group_logo.webp" type="image/webp">
+    <meta name="description" content="Meet the Electrochemical Energy &amp; Sustainable Materials Lab at the University of Macau. Explore our research, team, publications and latest news.">
     <title>Electrochemical Energy & Sustainable Materials Lab | University of Macau</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="mobile-styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="preload" as="image" href="images/lunbo.jpg">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <script>
         var _hmt = _hmt || [];
         (function() {
@@ -21,15 +21,14 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header>
         <nav class="navbar">
             <div class="logo">
                 <a href="https://www.um.edu.mo/" aria-label="University of Macau Link">
-                    <img src="logo/UM_logo_transparent.png" alt="University of Macau">
+                    <img width="240" height="200" src="logo/UM_logo_transparent.webp" alt="University of Macau">
                 </a>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <i class="fas fa-bars"></i>
-                </button>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
             </div>
             <ul class="nav-links">
                 <li><a href="home.html" class="active" aria-current="page">Home</a></li>
@@ -42,20 +41,25 @@
         </nav>
     </header>
 
-    <main class="home-page">
-        <section class="hero">
+    <main id="main" tabindex="-1" class="home-page">
+        <section class="hero" data-slideshow>
             <div class="hero-slider">
-                <div class="hero-slide" style="background-image: url('images/lunbo.jpg')"></div>
-                <div class="hero-slide" style="background-image: url('images/Slideshow1.jpg')"></div>
-                <div class="hero-slide" style="background-image: url('images/Slideshow2.jpg')"></div>
-                <div class="hero-slide" style="background-image: url('images/um_image5.jpg')"></div>
+                <img class="hero-slide active" data-slide src="images/lunbo.jpg" fetchpriority="high" alt="">
+                <img class="hero-slide" data-slide="images/Slideshow1.jpg" alt="">
+                <img class="hero-slide" data-slide="images/Slideshow2.jpg" alt="">
+                <img class="hero-slide" data-slide="images/um_image5.jpg" alt="">
             </div>
             <div class="hero-overlay"></div>
             <div class="hero-content">
                 <h1>Multiscale Approaches to Sustainable Energy‑Material Development</h1>
                 <p>Electrochemical Energy & Sustainable Materials Lab @ University of Macau</p>
+                <div class="hero-actions">
+                    <a href="research.html">Explore Research</a>
+                    <a href="openings.html">Join Our Lab</a>
+                </div>
             </div>
             <div class="hero-indicators">
+                <button type="button" class="rotation-toggle" aria-label="Pause slideshow"></button>
                 <button type="button" class="indicator active" aria-label="Show slide 1" aria-current="true"></button>
                 <button type="button" class="indicator" aria-label="Show slide 2" aria-current="false"></button>
                 <button type="button" class="indicator" aria-label="Show slide 3" aria-current="false"></button>
@@ -68,12 +72,12 @@
             <div class="about-content">
                 <div class="about-text">
                     <div class="group-logo-mark">
-                        <img src="images/group_logo.png" width="88" height="88" alt="Electrochemical Energy &amp; Sustainable Materials Lab logo">
+                        <img src="images/thumbs/group_logo.webp" width="88" height="88" alt="Electrochemical Energy &amp; Sustainable Materials Lab logo">
                     </div>
                     <p>Our group develops advanced materials, interfaces, and electrolyte chemistries for sustainable energy storage and beyond. We combine electrochemistry, materials science, and multiscale characterization to understand ion transport, interfacial reactions, and degradation mechanisms, then translate these insights into practical battery systems. Our research spans aqueous zinc batteries, redox flow batteries, lithium-ion battery materials and prelithiation, operando and in situ diagnostics, and sustainability-driven directions including biomass upcycling, atmospheric water harvesting, and AI-guided materials discovery. By connecting molecular-scale chemistry with cell-level engineering, we aim to create safer, longer-lasting, higher-energy, and more sustainable energy technologies.</p>
                 </div>
                 <div class="about-image">
-                    <img src="images/about.jpg" alt="Lab Photo">
+                    <img src="images/about.jpg" width="1707" height="1280" alt="Lab members at the University of Macau" decoding="async">
                 </div>
             </div>
         </section>
@@ -81,34 +85,34 @@
         <section class="research-section">
             <h2>Research</h2>
             <div class="highlights-grid">
-                <div class="highlight-card">
+                <a class="highlight-card" href="research.html#aqueous-zinc">
                     <div class="highlight-icon">
-                        <i class="fas fa-battery-full"></i>
+                        <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#battery"></use></svg>
                     </div>
                     <h3>Aqueous Zinc Batteries</h3>
                     <p>Electrolyte engineering, separator design, Zn-metal interfaces, and practical cell configurations.</p>
-                </div>
-                <div class="highlight-card">
+                </a>
+                <a class="highlight-card" href="research.html#redox-flow">
                     <div class="highlight-icon">
-                        <i class="fas fa-tint"></i>
+                        <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#water"></use></svg>
                     </div>
                     <h3>Redox Flow Batteries</h3>
                     <p>Solvation regulation and application-driven electrolyte design for stable, efficient flow batteries.</p>
-                </div>
-                <div class="highlight-card">
+                </a>
+                <a class="highlight-card" href="research.html#lithium-ion">
                     <div class="highlight-icon">
-                        <i class="fas fa-bolt"></i>
+                        <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#bolt"></use></svg>
                     </div>
                     <h3>Lithium-Ion Battery Materials</h3>
                     <p>Prelithiation chemistry, diagnostic strategies, degradation analysis, and practical cell solutions.</p>
-                </div>
-                <div class="highlight-card">
+                </a>
+                <a class="highlight-card" href="research.html#sustainability">
                     <div class="highlight-icon">
-                        <i class="fas fa-leaf"></i>
+                        <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#leaf"></use></svg>
                     </div>
                     <h3>Sustainability &amp; AI</h3>
                     <p>Atmospheric water harvesting, waste upcycling, and AI-guided electrochemical research.</p>
-                </div>
+                </a>
             </div>
         </section>
 
@@ -117,10 +121,10 @@
             <div class="section-container">
                 <div class="pi-card">
                     <div class="pi-image">
-                        <img src="images/liqing.png" alt="Prof. Qing Li" loading="lazy">
+                        <img width="147" height="213" src="images/liqing.png" alt="Prof. Qing Li" loading="lazy">
                         <div class="social-links pi-profile-links" aria-label="Academic profiles">
                             <a href="mailto:liqing@um.edu.mo" class="social-link" aria-label="Email Prof. Qing Li" title="Email">
-                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#mail"></use></svg>
                             </a>
                             <a href="https://scholar.google.com/citations?user=XRB2rKIAAAAJ&amp;hl=en&amp;oi=ao" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
                                 <img class="profile-logo" src="logo/googlescholar.svg" alt="" aria-hidden="true">
@@ -133,9 +137,9 @@
                             </a>
                         </div>
                         <a class="institute-profile-button" href="https://iapme.um.edu.mo/people/academic-staff/li-qing/" target="_blank" rel="noopener noreferrer">
-                            <i class="fas fa-university" aria-hidden="true"></i>
+                            <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#university"></use></svg>
                             <span>IAPME Profile</span>
-                            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                            <svg class="icon" aria-hidden="true"><use href="logo/icons.svg#external"></use></svg>
                         </a>
                     </div>
                     <div class="pi-info">
@@ -153,21 +157,21 @@
                             <div><strong>49</strong><span>h-index</span></div>
                             <div><strong>Top 2%</strong><span>Stanford/Elsevier Scientist</span></div>
                         </div>
-                        <a href="team.html" class="profile-link">View Full Profile &amp; Credentials <i class="fas fa-arrow-right"></i></a>
+                        <a href="team.html" class="profile-link">View Full Profile &amp; Credentials</a>
                     </div>
                 </div>
             </div>
         </section>
 
         <section id="members" class="members-section">
-            <h2>Members</h2>
+            <h2 id="member-title">Members</h2>
             <div class="section-container">
                 <div class="member-slider-container">
                     <button type="button" class="slider-btn prev" aria-label="Previous members">←</button>
-                    <div class="member-slider">
+                    <div class="member-slider" tabindex="0" role="region" aria-labelledby="member-title">
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/guo_jinhua.jpg" alt="Jinhua Guo" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="543" src="images/thumbs/guo_jinhua.webp" alt="Jinhua Guo" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Jinhua Guo</h3>
                                 <p class="period">Postdoctoral Researcher</p>
@@ -176,7 +180,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/jiang_zhenjing.jpg" alt="Zhenjing Jiang" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="551" src="images/thumbs/jiang_zhenjing.webp" alt="Zhenjing Jiang" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Zhenjing Jiang</h3>
                                 <p class="period">Postdoctoral Researcher</p>
@@ -185,7 +189,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/li_zhaoxin.jpg" alt="Zhaoxin Li" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="390" height="488" src="images/thumbs/li_zhaoxin.webp" alt="Zhaoxin Li" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Zhaoxin Li</h3>
                                 <p class="period">Ph.D. Student</p>
@@ -194,7 +198,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/jiang_zhenyu.jpg" alt="Zhenyu Jiang" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="399" height="580" src="images/thumbs/jiang_zhenyu.webp" alt="Zhenyu Jiang" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Zhenyu Jiang</h3>
                                 <p class="period">Ph.D. Student</p>
@@ -203,7 +207,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/liu_shuchang.jpg" alt="Shuchang Liu" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="387" height="580" src="images/thumbs/liu_shuchang.webp" alt="Shuchang Liu" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Shuchang Liu</h3>
                                 <p class="period">Ph.D. Student</p>
@@ -212,7 +216,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/xia_zhiyuan.jpg" alt="Zhiyuan Xia" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="560" src="images/thumbs/xia_zhiyuan.webp" alt="Zhiyuan Xia" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Zhiyuan Xia</h3>
                                 <p class="period">Ph.D. Student</p>
@@ -221,7 +225,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/chang_longjun.jpg" alt="Longjun Chang" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="358" height="441" src="images/thumbs/chang_longjun.webp" alt="Longjun Chang" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Longjun Chang</h3>
                                 <p class="period">Ph.D. Student</p>
@@ -230,7 +234,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/zhang_zhaoyang.jpg" alt="Zhaoyang Zhang" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="420" src="images/thumbs/zhang_zhaoyang.webp" alt="Zhaoyang Zhang" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Zhaoyang Zhang</h3>
                                 <p class="period">Ph.D. Student</p>
@@ -239,7 +243,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/fu_yuhua.jpg" alt="Yuhua Fu" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="406" height="580" src="images/thumbs/fu_yuhua.webp" alt="Yuhua Fu" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Yuhua Fu</h3>
                                 <p class="period">Master's Student</p>
@@ -248,7 +252,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/wang_junqiang.jpg" alt="Junqiang Wang" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="525" src="images/thumbs/wang_junqiang.webp" alt="Junqiang Wang" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Junqiang Wang</h3>
                                 <p class="period">Master's Student</p>
@@ -257,7 +261,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/zhu_bo.jpg" alt="Bo Zhu" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="499" src="images/thumbs/zhu_bo.webp" alt="Bo Zhu" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Bo Zhu</h3>
                                 <p class="period">Master's Student</p>
@@ -266,7 +270,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/liang_wenbo.jpg" alt="Wenbo Liang" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="560" src="images/thumbs/liang_wenbo.webp" alt="Wenbo Liang" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Wenbo Liang</h3>
                                 <p class="period">Master's Student</p>
@@ -275,7 +279,7 @@
                         </div>
 
                         <div class="member-card">
-                            <div class="member-photo"><img src="images/hu_biao.jpg" alt="Biao Hu" loading="lazy"></div>
+                            <div class="member-photo"><img decoding="async" width="420" height="315" src="images/thumbs/hu_biao.webp" alt="Biao Hu" loading="lazy"></div>
                             <div class="member-info">
                                 <h3>Biao Hu</h3>
                                 <p class="period">Research Assistant</p>
@@ -294,11 +298,11 @@
         <section id="publications" class="publications-section">
             <h2>Publications</h2>
             <div class="publications-container">
-                <button type="button" class="pub-slider-btn prev" aria-label="Previous publications">←</button>
+                <button type="button" hidden class="pub-slider-btn prev" aria-label="Previous publications">←</button>
                 <div class="publications-grid" id="home-publications-grid">
-                    <!-- Publications will be loaded dynamically -->
+                    <p role="status">Loading…</p>
                 </div>
-                <button type="button" class="pub-slider-btn next" aria-label="Next publications">→</button>
+                <button type="button" hidden class="pub-slider-btn next" aria-label="Next publications">→</button>
             </div>
             <div class="view-all-container">
                 <a href="publications.html" class="view-all-btn">View All Publications</a>
@@ -308,11 +312,11 @@
         <section id="news" class="news-section">
             <h2>News</h2>
             <div class="news-container">
-                <button type="button" class="news-slider-btn prev" aria-label="Previous news">←</button>
+                <button type="button" hidden class="news-slider-btn prev" aria-label="Previous news">←</button>
                 <div class="news-grid" id="home-news-grid">
-                    <!-- News will be loaded dynamically -->
+                    <p role="status">Loading…</p>
                 </div>
-                <button type="button" class="news-slider-btn next" aria-label="Next news">→</button>
+                <button type="button" hidden class="news-slider-btn next" aria-label="Next news">→</button>
             </div>
             <div class="view-all-container">
                 <a href="news.html" class="view-all-btn">View All News</a>
@@ -322,16 +326,16 @@
 
 
     <footer>
-        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img src="logo/UM_logo.png" alt="University of Macau" loading="lazy" decoding="async"></a></div>
+        <div class="footer-logo"><a href="https://www.um.edu.mo/" target="_blank" rel="noopener noreferrer" aria-label="University of Macau homepage"><img width="380" height="327" src="logo/UM_logo.webp" alt="University of Macau" loading="lazy" decoding="async"></a></div>
         <div class="contact-info">
             <div class="contact-copy">
                 <h3>Contact Us</h3>
                 <p>Address: University Avenue, Taipa, Macau, China</p>
                 <p>University of Macau Research Building (N23)</p>
-                <p>Tel: +853 8822 4142</p>
+                <p>Tel: <a href="tel:+85388224142">+853 8822 4142</a></p>
                 <p>Fax: +853 8822 2454</p>
-                <p>Email: liqing@um.edu.mo</p>
-                <p>General enquiries: iapme.enquiry@um.edu.mo</p>
+                <p>Email: <a href="mailto:liqing@um.edu.mo">liqing@um.edu.mo</a></p>
+                <p>General enquiries: <a href="mailto:iapme.enquiry@um.edu.mo">iapme.enquiry@um.edu.mo</a></p>
             </div>
             <div class="wechat-card">
                 <img src="images/liqing_research.png" alt="Scan to follow the Electrochemical Energy & Sustainable Materials Lab WeChat account" loading="lazy" decoding="async">
@@ -342,81 +346,6 @@
 
     <script src="nav.js"></script>
     <script src="script.js"></script>
-    <script>
-        // Load publications for home page
-        document.addEventListener('DOMContentLoaded', function() {
-            loadHomePublications();
-            loadHomeNews();
-        });
-
-        function loadHomePublications() {
-            fetch('publications.json?v=20260914')
-                .then(response => response.json())
-                .then(data => {
-                    const publicationsGrid = document.getElementById('home-publications-grid');
-                    if (!publicationsGrid) return;
-
-                    // Sort by date (newest first) and take first 10
-                    const sortedPublications = data.publications
-                        .sort((a, b) => new Date(b.date) - new Date(a.date))
-                        .slice(0, 10);
-
-                    // Generate HTML
-                    const html = sortedPublications.map(pub => `
-                        <div class="publication-card">
-                            <div class="pub-image">
-                                <img src="${pub.image}" alt="${pub.journal}" loading="lazy" decoding="async">
-                            </div>
-                            <div class="pub-content">
-                                <h4>${pub.title}</h4>
-                                <p class="journal">${pub.journal}</p>
-                                <a href="${pub.doi}" class="read-more">Read More ></a>
-                            </div>
-                        </div>
-                    `).join('');
-
-                    publicationsGrid.innerHTML = html;
-                    if (window.applySiteLanguage) window.applySiteLanguage();
-
-                })
-                .catch(error => console.error('Error loading publications:', error));
-        }
-
-        function loadHomeNews() {
-            fetch('news.json')
-                .then(response => response.json())
-                .then(data => {
-                    const newsGrid = document.getElementById('home-news-grid');
-                    if (!newsGrid) return;
-
-                    // Featured news first, then date (newest first).
-                    const sortedNews = data.news
-                        .sort((a, b) => Number(!!b.featured) - Number(!!a.featured) || new Date(b.date) - new Date(a.date))
-                        .slice(0, 9);
-
-                    // Generate HTML
-                    const html = sortedNews.map(item => {
-                        const dateObj = new Date(item.date);
-                        const formattedDate = dateObj.toLocaleDateString('en-US', { 
-                            year: 'numeric', 
-                            month: 'short', 
-                            day: '2-digit' 
-                        });
-                        return `
-                        <div class="news-card">
-                            <h3>${item.title}</h3>
-                            <p class="date">${formattedDate}</p>
-                            <p class="news-content">${item.summary}</p>
-                            <a href="${item.link}" class="read-more">Read More ></a>
-                        </div>
-                    `}).join('');
-
-                    newsGrid.innerHTML = html;
-                    if (window.applySiteLanguage) window.applySiteLanguage();
-                })
-                .catch(error => console.error('Error loading news:', error));
-        }
-    </script>
     <script src="language.js"></script>
 </body>
 </html>
